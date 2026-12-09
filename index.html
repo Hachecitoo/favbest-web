@@ -114,10 +114,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .cta .caja{padding:36px 24px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hero-mini{padding:56px 0 40px}
+.sec{padding:56px 0;border-top:1px solid var(--linea)}
+.sec h2{margin-bottom:24px}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.tarjetas>div{background:var(--blanco);border:1px solid var(--linea);border-radius:18px;padding:20px}
+.tarjetas h3{margin-bottom:6px}
+.tarjetas p{margin:0;color:var(--gris);font-size:16px}
+.capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.capturas figure{margin:0}
+.capturas figcaption{margin-top:10px;color:var(--gris);font-size:15px}
+.contacto-btn{display:inline-block;background:var(--chicle);color:var(--tinta);font-weight:700;border:0;border-radius:999px;padding:14px 26px;font-size:17px;cursor:pointer;font-family:var(--body)}
+dialog{border:0;border-radius:20px;padding:24px;max-width:340px;width:calc(100% - 32px);background:var(--blanco);color:var(--tinta)}
+dialog::backdrop{background:rgba(22,18,31,.45)}
+dialog h3{margin-bottom:12px}
+dialog .op{display:block;width:100%;text-align:left;padding:14px 16px;margin:8px 0;border-radius:14px;border:1px solid var(--linea);background:var(--crema);font:600 16px var(--body);color:var(--tinta);text-decoration:none;cursor:pointer}
+dialog .cerrar{margin-top:8px;background:none;border:0;color:var(--gris);font:500 15px var(--body);cursor:pointer;width:100%}
+.pie{padding:32px 0;border-top:1px solid var(--linea);color:var(--gris);font-size:15px}
+.pie a{color:var(--tinta)}
+.pie .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
 </style>
 </head>
 <body>
-
 <header>
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="Favbest, inicio">
@@ -126,11 +145,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </a>
     <nav aria-label="Principal">
       <a href="#app">La app</a>
-      <a href="#mision">Misión</a>
-      <a href="#objetivos">Objetivos</a>
-      <a href="#ejemplos">Ejemplos</a>
-      <a href="#funciones">Novedades</a>
-      <a href="#rsc">RSC</a>
+      <a href="#novedades">Novedades</a>
+      <a href="#contacto">Contacto</a>
     </nav>
   </div>
 </header>
@@ -139,14 +155,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="etq">App para amantes de la comida</span>
+      <span class="etq">Para amantes de la comida</span>
       <h1>Lo viste. <mark>Lo guardas.</mark> Lo vives.</h1>
-      <p class="lead">Favbest convierte los restaurantes que descubres en reels de Instagram y TikTok en una lista ordenada, con mapa, que no se pierde entre cientos de vídeos guardados.</p>
+      <p class="lead">Pega el enlace de un reel de Instagram o TikTok y Favbest guarda el restaurante por ti, con su dirección, su foto y un mapa.</p>
       <p class="lema">Pega el enlace. <span>Nosotros hacemos el resto.</span></p>
     </div>
     <div class="movil" aria-label="Ejemplo de la pantalla de añadir un sitio">
       <div class="barra">
-        <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29C9 22 4 17.5 4 12.2 4 8.2 7 5.5 10.4 5.5c2.4 0 4.3 1.3 5.6 3.2 1.3-1.9 3.2-3.2 5.6-3.2C25 5.5 28 8.2 28 12.2 28 17.5 23 22 16 29z" fill="#FF5FA2" stroke="#16121F" stroke-width="2.2" stroke-linejoin="round"/></svg>
+        <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29C9 22 4 17.5 4 12.2 4 8.2 7 5.5 10.4 5.5c2.4 0 4.3 1.3 5.6 3.2 1.3-1.9 3.2-3.2 5.6-3.2C25 5.5 28 8.2 28 12.2 28 17.5 23 22 16 29z" fill="#FF5FA2" stroke="#16121F" stroke-width="2" stroke-linejoin="round"/><circle cx="16" cy="12.5" r="3" fill="#D7FF3A" stroke="#16121F" stroke-width="2"/></svg>
         Añadir sitio
       </div>
       <div class="campo">instagram.com/reel/…</div>
@@ -161,160 +177,107 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="app">
+<section id="app" class="sec">
   <div class="wrap">
-    <div class="dos">
-      <div>
-        <span class="etq">Qué es Favbest</span>
-        <h2>Tus descubrimientos, por fin en un solo sitio.</h2>
-      </div>
-      <div class="cuerpo">
-        <p>Cada día miles de personas descubren restaurantes en vídeos cortos. Los guardan en un rincón de la red social, y semanas después ya no recuerdan ni el nombre ni la ciudad.</p>
-        <p>Favbest resuelve ese problema. Pegas el enlace del reel y la app lee la descripción, busca el local en Google Maps y rellena por ti el nombre, la dirección, la categoría y una foto. Tú solo confirmas.</p>
-        <p>Después lo tienes todo ordenado: por probar, ya probados, por ciudad y por tipo de cocina, y en un mapa para saber qué tienes cerca cuando te apetece salir.</p>
-      </div>
-    </div>
+    <h2>Cómo funciona</h2>
     <div class="pasos">
-      <div class="paso"><span class="n">1</span><h3>Pega el enlace</h3><p>Copia el link de un reel de Instagram o un vídeo de TikTok y pégalo en la app.</p></div>
-      <div class="paso"><span class="n">2</span><h3>Confirma el sitio</h3><p>Favbest propone el restaurante con su dirección y su foto. Si no es el correcto, eliges otro o lo buscas a mano.</p></div>
-      <div class="paso"><span class="n">3</span><h3>Vívelo</h3><p>Ábrelo en el mapa, sigue la ruta, reserva y, cuando vayas, márcalo como probado con tu valoración.</p></div>
+      <div class="paso"><span class="n">1</span><h3>Pega el enlace</h3><p>Copia el link de un reel de Instagram o TikTok.</p></div>
+      <div class="paso"><span class="n">2</span><h3>Confirma el sitio</h3><p>Favbest propone el restaurante con dirección y foto.</p></div>
+      <div class="paso"><span class="n">3</span><h3>Vívelo</h3><p>Ábrelo en el mapa, ve y márcalo como probado.</p></div>
     </div>
   </div>
 </section>
 
-<section id="mision" class="mision">
+<section class="sec">
   <div class="wrap">
-    <span class="etq">Nuestra misión</span>
-    <blockquote>Que ningún buen sitio se quede olvidado en un vídeo. Ayudamos a las personas a <em>convertir lo que descubren en experiencias reales</em>.</blockquote>
-    <div class="valores">
-      <div><h3>Sencillez</h3><p>Una app que se entiende en cinco segundos. Pegar, confirmar, guardar.</p></div>
-      <div><h3>Confianza</h3><p>Tus guardados son tuyos. Cada usuario ve únicamente su propia información.</p></div>
-      <div><h3>Cercanía</h3><p>Hablamos de tú, sin tecnicismos, como lo haría un amigo que sabe dónde comer bien.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="objetivos">
-  <div class="wrap">
-    <span class="etq">Qué buscamos</span>
-    <h2>Objetivos</h2>
-    <div class="lista">
-      <div class="fila"><span class="fase"><i></i>Hoy</span><h3>Guardar sin esfuerzo</h3><p>Que añadir un restaurante desde un enlace tarde segundos, con datos correctos y sin escribir nada a mano.</p></div>
-      <div class="fila"><span class="fase"><i></i>Hoy</span><h3>Ordenar y encontrar</h3><p>Listas por estado, ciudad y categoría, y un mapa propio para decidir dónde ir según dónde estés.</p></div>
-      <div class="fila fut"><span class="fase"><i></i>Siguiente</span><h3>Guardar desde el menú compartir</h3><p>Enviar un vídeo a Favbest directamente desde Instagram o TikTok, sin copiar y pegar.</p></div>
-      <div class="fila fut"><span class="fase"><i></i>Siguiente</span><h3>Descubrir con otras personas</h3><p>Recomendaciones de sitios guardados por otros perfiles y creadores, siempre con consentimiento y respeto a la privacidad.</p></div>
-      <div class="fila fut"><span class="fase"><i></i>Futuro</span><h3>Avisos cuando estás cerca</h3><p>Una notificación amable cuando pasas cerca de un sitio que querías probar.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="ejemplos">
-  <div class="wrap">
-    <span class="etq">La app por dentro</span>
-    <h2>Así se ve Favbest.</h2>
-    <p style="margin-top:18px;color:var(--gris)">Pantallas de ejemplo con datos ilustrativos.</p>
-    <div class="galeria">
-      <div class="ej">
+    <h2>Por dentro</h2>
+    <div class="capturas">
+      <figure>
         <div class="marco">
           <div class="tit">Guardados</div>
-          <div class="chips"><span class="chip on">Por probar</span><span class="chip">Ya probados</span><span class="chip">Madrid</span></div>
+          <div class="chips"><span class="chip on">Por probar</span><span class="chip">Ya probados</span></div>
           <div class="item"><div class="foto" style="background:var(--chicle)"></div><div><b>La Once Mil</b><small>Tapas · Madrid</small></div></div>
           <div class="item"><div class="foto" style="background:var(--mandarina)"></div><div><b>Trattoria Nonna</b><small>Italiano 🇮🇹 · Madrid</small></div></div>
-          <div class="item"><div class="foto" style="background:var(--lima)"></div><div><b>Ramen Hoshi</b><small>Japonés 🇯🇵 · Madrid</small></div></div>
         </div>
-        <h3>Tu lista</h3>
-        <p>Filtra por lo que te queda por probar, por ciudad o por cocina, con la bandera de cada país.</p>
-      </div>
-      <div class="ej">
+        <figcaption>Tu lista, filtrada por lo que te queda por probar.</figcaption>
+      </figure>
+      <figure>
         <div class="marco">
           <div class="tit">Mapa</div>
           <div class="mapa" aria-hidden="true">
-            <svg viewBox="0 0 200 180" preserveAspectRatio="xMidYMid slice"><path d="M-10 120 Q60 90 110 110 T220 70" stroke="#fff" stroke-width="10" fill="none"/><path d="M40 -10 Q60 70 90 110 T130 200" stroke="#fff" stroke-width="8" fill="none"/><path d="M-10 40 L220 30" stroke="#fff" stroke-width="5" fill="none"/>
-            <g fill="#FF5FA2" stroke="#16121F" stroke-width="2"><circle cx="70" cy="70" r="8"/><circle cx="125" cy="105" r="8"/><circle cx="150" cy="55" r="8"/></g></svg>
+            <svg viewBox="0 0 200 180" preserveAspectRatio="xMidYMid slice"><g fill="#FF5FA2" stroke="#16121F" stroke-width="2"><circle cx="70" cy="70" r="8"/><circle cx="125" cy="105" r="8"/><circle cx="150" cy="55" r="8"/></g></svg>
           </div>
-          <div class="item"><div><b>La Once Mil</b><small>Cómo llegar · Ver sitio</small></div></div>
         </div>
-        <h3>Tu mapa</h3>
-        <p>Todos tus sitios en un mapa, centrado en la ciudad que has elegido. Con un toque abres la ruta.</p>
-      </div>
-      <div class="ej">
+        <figcaption>Tus sitios en el mapa, con la ruta a un toque.</figcaption>
+      </figure>
+      <figure>
         <div class="marco">
           <div class="tit">Ya fui</div>
           <div class="estrellas" aria-label="4 de 5 estrellas">★★★★☆</div>
           <div class="campo" style="white-space:normal">Los callos, brutales. Volver con amigos.</div>
-          <div class="btn" style="margin-top:auto">Guardar</div>
         </div>
-        <h3>Tu valoración</h3>
-        <p>Cuando lo pruebas, lo puntúas y apuntas lo que pediste. Así tu perfil se convierte en tu guía personal.</p>
-      </div>
+        <figcaption>Puntúa lo que probaste y tu perfil se convierte en tu guía.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<section id="funciones">
+<section id="novedades" class="sec">
   <div class="wrap">
-    <span class="etq">Novedades</span>
-    <h2>Lo que ya puedes hacer.</h2>
-    <div class="rsc">
-      <div class="comp"><h3>🔗 Guarda desde un link</h3><p>Pegas el enlace de un reel de Instagram o TikTok y la app rellena el sitio. Si el vídeo habla de varios restaurantes, los guardas todos de golpe. Y te avisa si ya lo tenías.</p></div>
-      <div class="comp"><h3>🔥 Quiero ir ya</h3><p>Marca los sitios que te mueren de ganas de probar y salen los primeros en tu lista.</p></div>
-      <div class="comp"><h3>🗺️ Mapa con filtros</h3><p>Filtra por lo que te queda por probar y por precio, de € a €€€€. Elige la ciudad que quieras.</p></div>
-      <div class="comp"><h3>🏷️ Categorías automáticas</h3><p>Más de 60, con Estrella Michelin y Mercado gastronómico. ¿Falta alguna? Crea la tuya.</p></div>
-      <div class="comp"><h3>💶 Precio por persona</h3><p>Al guardar ves un precio estimado. Cuando vas, apuntas lo que gastaste de verdad.</p></div>
-      <div class="comp"><h3>✅ Ya fui</h3><p>Puntúa el sitio, apunta lo que pediste y tu gasto real. Así tu perfil se convierte en tu guía.</p></div>
-      <div class="comp"><h3>👤 Perfil con logros</h3><p>Tus cocinas favoritas, tus logros y las cuentas que más te inspiran. Toca el @ y abre su perfil de Instagram o TikTok.</p></div>
-      <div class="comp"><h3>🎲 ¿No sabes dónde ir hoy?</h3><p>Un botón que elige por ti un sitio de tu lista. Sin pensar, sin scroll.</p></div>
-      <div class="comp"><h3>✨ Sitios recién añadidos</h3><p>Los que acabas de guardar brillan, para que los encuentres al momento.</p></div>
-      <div class="comp"><h3>🔎 Búsqueda por dirección</h3><p>Busca un sitio escribiendo su calle o su zona, sin tener que recordar el nombre.</p></div>
-      <div class="comp"><h3>🧩 Tu perfil, a tu manera</h3><p>Ordena y oculta las tarjetas de tu perfil como quieras.</p></div>
-      <div class="comp"><h3>🧭 Cómo llegar</h3><p>Elige si quieres abrir la ruta en Apple Maps o en Google Maps.</p></div>
-      <div class="comp"><h3>✉️ Contacto fácil</h3><p>Al pulsar «Ayuda», escribe desde Gmail o desde la app de Outlook.</p></div>
-      <div class="comp"><h3>📸 Fotos de cada sitio</h3><p>Ves fotos de Google de cada lugar y cambias de foto cuando quieras.</p></div>
-      <div class="comp"><h3>📲 Beta en TestFlight</h3><p>Pide acceso escribiendo a hola@favbest.es y pruébala antes que nadie.</p></div>
+    <h2>Novedades</h2>
+    <div class="tarjetas">
+      <div><h3>🔗 Guarda desde un link</h3><p>Si el vídeo habla de varios sitios, los guardas todos de golpe.</p></div>
+      <div><h3>🔥 Quiero ir ya</h3><p>Marca lo que más te apetece y sale primero.</p></div>
+      <div><h3>🗺️ Mapa con filtros</h3><p>Por precio, por ciudad y por lo que te queda por probar.</p></div>
+      <div><h3>🧭 Cómo llegar</h3><p>Ábrela en Apple Maps o en Google Maps.</p></div>
+      <div><h3>💶 Gasto aproximado</h3><p>Ves el precio por persona antes de ir.</p></div>
+      <div><h3>🔎 Búsqueda por dirección</h3><p>Encuentra un sitio por su calle o su zona.</p></div>
+      <div><h3>✨ Sitios recién añadidos</h3><p>Lo último que guardas brilla para encontrarlo al momento.</p></div>
+      <div><h3>🧩 Tu perfil, a tu manera</h3><p>Ordena y oculta las tarjetas como quieras.</p></div>
     </div>
-    <p class="nota"><strong>Muy pronto:</strong> compartir directamente desde el menú de Instagram y TikTok, y avisos cuando pasas cerca de un sitio que tienes guardado.</p>
+    <p class="nota"><strong>Muy pronto:</strong> compartir directamente desde Instagram y TikTok, y avisos cuando pasas cerca de un sitio guardado.</p>
   </div>
 </section>
 
-<section id="rsc">
+<section class="sec" id="mision">
   <div class="wrap">
-    <span class="etq">Responsabilidad social corporativa</span>
-    <h2>Compromisos con quienes nos rodean.</h2>
-    <div class="rsc">
-      <div class="comp"><span class="ico" style="background:var(--lima)">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16121F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg></span>
-        <h3>Apoyo al comercio local</h3><p>Ponemos el foco en restaurantes de barrio y negocios independientes, no solo en grandes cadenas. Queremos que descubrirlos sea más fácil.</p></div>
-      <div class="comp"><span class="ico" style="background:var(--chicle)">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16121F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
-        <h3>Privacidad y datos</h3><p>Recogemos solo lo necesario para que la app funcione. Cada persona accede únicamente a sus propios datos y puede borrarlos cuando quiera.</p></div>
-      <div class="comp"><span class="ico" style="background:var(--mandarina)">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16121F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c4-3 7-6 7-10a7 7 0 0 0-14 0c0 4 3 7 7 10z"/><circle cx="12" cy="11" r="2"/></svg></span>
-        <h3>Comida con cultura</h3><p>Valoramos la diversidad gastronómica. Cada cocina aparece con su origen y su bandera, y damos visibilidad a tradiciones de todo el mundo.</p></div>
-      <div class="comp"><span class="ico" style="background:var(--crema)">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16121F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg></span>
-        <h3>Uso responsable</h3><p>Diseñamos para que la app ahorre tiempo y no lo robe: sin avisos invasivos, sin diseño pensado para engancharte. Y respetamos a los creadores citando siempre la fuente de cada recomendación.</p></div>
-    </div>
-    <p class="nota">Estos compromisos son los principios con los que construimos Favbest. Los iremos concretando con acciones y resultados medibles a medida que el proyecto crezca.</p>
+    <h2>Por qué Favbest</h2>
+    <p class="lead">Que ningún buen sitio se quede olvidado en un vídeo. Sencillez, confianza y un trato cercano: tus guardados son tuyos.</p>
   </div>
 </section>
 
-<section class="cta">
+<section id="contacto" class="sec">
   <div class="wrap">
-    <div class="caja">
-      <h2>Estamos construyendo Favbest.</h2>
-      <p>La app está en fase de pruebas. Si quieres probarla pronto o colaborar con nosotros, escríbenos.</p>
-      <a class="boton" href="mailto:hola@favbest.es">hola@favbest.es</a>
-      <p style="font-size:14px">Escríbenos si quieres probarla pronto o colaborar con nosotros.</p>
-    </div>
+    <h2>Contacto</h2>
+    <p>Escríbenos para cualquier duda, sugerencia o para pedir acceso a la beta.</p>
+    <button class="contacto-btn" id="abrir-contacto" type="button">Escribir a hola@favbest.es</button>
+    <dialog id="dlg-contacto" aria-labelledby="dlg-titulo">
+      <h3 id="dlg-titulo">¿Cómo quieres escribirnos?</h3>
+      <a class="op" href="mailto:hola@favbest.es">Correo del iPhone (Mail)</a>
+      <a class="op" href="https://mail.google.com/mail/?view=cm&amp;to=hola@favbest.es" target="_blank" rel="noopener">Gmail</a>
+      <a class="op" href="https://outlook.live.com/mail/0/deeplink/compose?to=hola@favbest.es" target="_blank" rel="noopener">Outlook</a>
+      <button class="op" id="copiar" type="button">Copiar la dirección</button>
+      <button class="cerrar" id="cerrar-contacto" type="button">Cerrar</button>
+    </dialog>
   </div>
 </section>
 </main>
 
-<footer>
+<footer class="pie">
   <div class="wrap">
     <span>© 2026 Favbest</span>
-    <span>Lo viste. Lo guardas. Lo vives.</span>
+    <span><a href="/privacidad/">Privacidad</a> · <a href="#contacto">Contacto</a></span>
   </div>
 </footer>
+
+<script>
+const dlg=document.getElementById('dlg-contacto');
+document.getElementById('abrir-contacto').addEventListener('click',()=>dlg.showModal());
+document.getElementById('cerrar-contacto').addEventListener('click',()=>dlg.close());
+document.getElementById('copiar').addEventListener('click',async e=>{
+  try{await navigator.clipboard.writeText('hola@favbest.es');e.target.textContent='¡Copiada!';}
+  catch(err){e.target.textContent='hola@favbest.es';}
+});
+</script>
 </body>
 </html>
