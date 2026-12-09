@@ -134,6 +134,35 @@ dialog .cerrar{margin-top:8px;background:none;border:0;color:var(--gris);font:50
 .pie{padding:32px 0;border-top:1px solid var(--linea);color:var(--gris);font-size:15px}
 .pie a{color:var(--tinta)}
 .pie .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+.fase-app{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px;margin-top:8px}
+.tel{background:var(--blanco);border:2px solid var(--tinta);border-radius:28px;padding:16px 14px 18px;box-shadow:6px 6px 0 var(--tinta);margin:0}
+.tel .cab{display:flex;justify-content:space-between;align-items:center;margin:4px 4px 12px}
+.tel .cab b{font-family:var(--display);font-size:22px;font-weight:800}
+.tel .pild{font-size:12px;font-weight:700;border:2px solid var(--tinta);border-radius:99px;padding:3px 10px;background:var(--lima)}
+.tel .chips2{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}
+.tel .chips2 span{font-size:12px;font-weight:700;border:2px solid var(--tinta);border-radius:99px;padding:3px 10px}
+.tel .chips2 .on{background:var(--chicle)}
+.fila2{display:flex;gap:12px;align-items:center;background:var(--crema);border:1.5px solid var(--tinta);border-radius:16px;padding:8px;margin-bottom:10px}
+.fila2 .th{width:56px;height:56px;border-radius:12px;flex:none;display:flex;align-items:center;justify-content:center;font-size:28px;border:1.5px solid var(--tinta)}
+.fila2 b{display:block;font-size:15px;line-height:1.2}
+.fila2 small{display:block;color:var(--gris);font-size:12px;margin-top:3px}
+.fila2 .est{font-size:12px;font-weight:700;margin-top:4px}
+.tel .gasto{background:var(--lima);border:1.5px solid var(--tinta);border-radius:14px;padding:10px 12px;font-size:14px;margin-top:4px}
+.tel .btn2{display:block;text-align:center;background:var(--lima);border:2px solid var(--tinta);border-radius:99px;padding:10px;font-weight:800;font-size:15px;margin-top:10px;box-shadow:3px 3px 0 var(--tinta)}
+.tel .btn2.s{background:var(--blanco)}
+.mapa2{position:relative;height:330px;border-radius:18px;border:1.5px solid var(--tinta);overflow:hidden;background:#EEF3DC}
+.mapa2 svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;width:34px;height:34px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--chicle);border:2px solid var(--tinta);box-shadow:2px 2px 0 var(--tinta)}
+.pin.l{background:var(--lima)}
+.pin::after{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--blanco);border:1.5px solid var(--tinta)}
+.tarjeta-mapa{position:absolute;left:10px;right:10px;bottom:10px;background:var(--blanco);border:1.5px solid var(--tinta);border-radius:14px;padding:10px 12px;font-size:14px}
+.tarjeta-mapa b{display:block}
+.tarjeta-mapa small{color:var(--gris)}
+.ficha2{height:150px;border-radius:14px;border:1.5px solid var(--tinta);display:flex;align-items:center;justify-content:center;font-size:56px;margin-bottom:12px}
+.ficha2+p{margin:0}
+.pie-ficha{margin-top:6px;font-size:14px;color:var(--gris)}
+.caption2{margin:14px 4px 0;color:var(--gris);font-size:15px;line-height:1.45}
+@media (max-width:600px){.fase-app{gap:22px}}
 </style>
 </head>
 <body>
@@ -191,33 +220,69 @@ dialog .cerrar{margin-top:8px;background:none;border:0;color:var(--gris);font:50
 <section class="sec">
   <div class="wrap">
     <h2>Por dentro</h2>
-    <div class="capturas">
-      <figure>
-        <div class="marco">
-          <div class="tit">Guardados</div>
-          <div class="chips"><span class="chip on">Por probar</span><span class="chip">Ya probados</span></div>
-          <div class="item"><div class="foto" style="background:var(--chicle)"></div><div><b>La Once Mil</b><small>Tapas · Madrid</small></div></div>
-          <div class="item"><div class="foto" style="background:var(--mandarina)"></div><div><b>Trattoria Nonna</b><small>Italiano 🇮🇹 · Madrid</small></div></div>
+    <div class="fase-app">
+
+      <figure style="margin:0">
+        <div class="tel">
+          <div class="cab"><b>Guardados</b><span class="pild">Madrid ▾</span></div>
+          <div class="chips2"><span class="on">Todos 31</span><span>Por probar 23</span><span>Ya fui 8</span></div>
+          <div class="fila2"><div class="th" style="background:#FF5FA2">🍢</div><div><b>La Once Mil</b><small>Tapas · Madrid · €€</small><div class="est" style="color:var(--chicle)">Por probar</div></div></div>
+          <div class="fila2"><div class="th" style="background:#FF8A3D">🍝</div><div><b>Trattoria Nonna</b><small>Italiano 🇮🇹 · Madrid · €€€</small><div class="est" style="color:var(--chicle)">Por probar</div></div></div>
+          <div class="fila2"><div class="th" style="background:#D7FF3A">🍣</div><div><b>Ramen Hoshi</b><small>Japonés 🇯🇵 · Madrid · €€</small><div class="est">★ 4,8 · Ya fui</div></div></div>
         </div>
-        <figcaption>Tu lista, filtrada por lo que te queda por probar.</figcaption>
+        <p class="caption2">Tu lista, con la cocina, el precio y lo que te queda por probar.</p>
       </figure>
-      <figure>
-        <div class="marco">
-          <div class="tit">Mapa</div>
-          <div class="mapa" aria-hidden="true">
-            <svg viewBox="0 0 200 180" preserveAspectRatio="xMidYMid slice"><g fill="#FF5FA2" stroke="#16121F" stroke-width="2"><circle cx="70" cy="70" r="8"/><circle cx="125" cy="105" r="8"/><circle cx="150" cy="55" r="8"/></g></svg>
+
+      <figure style="margin:0">
+        <div class="tel">
+          <div class="cab"><b>Mapa</b><span class="pild">Filtros</span></div>
+          <div class="mapa2">
+            <svg viewBox="0 0 300 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="300" height="330" fill="#EEF3DC"/>
+              <path d="M-10 120 Q80 90 140 130 T320 90" stroke="#fff" stroke-width="14" fill="none"/>
+              <path d="M60 -10 Q90 120 150 170 T230 340" stroke="#fff" stroke-width="10" fill="none"/>
+              <path d="M-10 250 L320 200" stroke="#F7E7B5" stroke-width="8" fill="none"/>
+              <path d="M180 -10 L120 340" stroke="#F7E7B5" stroke-width="6" fill="none"/>
+              <rect x="20" y="20" width="60" height="40" rx="6" fill="#D9E8C0"/>
+              <rect x="210" y="210" width="70" height="60" rx="6" fill="#D9E8C0"/>
+              <text x="150" y="160" font-size="11" fill="#6B6575" text-anchor="middle">Chamberí</text>
+              <text x="60" y="215" font-size="11" fill="#6B6575">Malasaña</text>
+            </svg>
+            <span class="pin" style="left:60px;top:70px"></span>
+            <span class="pin l" style="left:170px;top:120px"></span>
+            <span class="pin" style="left:220px;top:40px"></span>
+            <span class="pin" style="left:90px;top:190px"></span>
+            <div class="tarjeta-mapa"><b>Trattoria Nonna</b><small>A 12 min andando · Cómo llegar</small></div>
           </div>
         </div>
-        <figcaption>Tus sitios en el mapa, con la ruta a un toque.</figcaption>
+        <p class="caption2">Tus sitios en el mapa, con la ruta a un toque.</p>
       </figure>
-      <figure>
-        <div class="marco">
-          <div class="tit">Ya fui</div>
-          <div class="estrellas" aria-label="4 de 5 estrellas">★★★★☆</div>
-          <div class="campo" style="white-space:normal">Los callos, brutales. Volver con amigos.</div>
+
+      <figure style="margin:0">
+        <div class="tel">
+          <div class="cab"><b>Ya fui</b><span class="pild">Guardar</span></div>
+          <div class="ficha2" style="background:#FF8A3D">🍢</div>
+          <b style="font-family:var(--display);font-size:20px">La Once Mil</b>
+          <div class="pie-ficha">Tapas · Madrid · €€</div>
+          <div class="fila2" style="margin-top:10px;background:var(--blanco)"><div><b>★★★★☆ 4/5</b><small>Los callos, brutales. Volver con amigos.</small></div></div>
+          <div class="gasto">💶 Gastaste 24 € por persona</div>
+          <span class="btn2">Guardar</span>
         </div>
-        <figcaption>Puntúa lo que probaste y tu perfil se convierte en tu guía.</figcaption>
+        <p class="caption2">Puntúa lo que probaste y apunta lo que gastaste. Tu perfil se vuelve tu guía.</p>
       </figure>
+
+      <figure style="margin:0">
+        <div class="tel">
+          <div class="cab"><b>Inicio</b><span class="pild">Madrid ▾</span></div>
+          <div class="chips2"><span class="on">🔥 Quiero ir ya · 5</span></div>
+          <div class="fila2"><div class="th" style="background:#FF5FA2">🥩</div><div><b>Quispe</b><small>Peruano · Madrid · €€</small><div class="est">🔥 Ya de ya</div></div></div>
+          <div class="fila2"><div class="th" style="background:#D7FF3A">🍔</div><div><b>La Birra Bar</b><small>Hamburguesas · Madrid · €</small><div class="est">★ 4,6</div></div></div>
+          <div class="fila2" style="background:var(--lima)"><div style="flex:1"><b>🎲 ¿No sabes dónde ir hoy?</b><small style="color:var(--tinta)">Elegimos uno de tus sitios por probar</small></div></div>
+          <span class="btn2">¡Vamos! →</span>
+        </div>
+        <p class="caption2">Inicio: lo que quieres probar, y un dado para decidir por ti.</p>
+      </figure>
+
     </div>
   </div>
 </section>
