@@ -163,6 +163,9 @@ dialog .cerrar{margin-top:8px;background:none;border:0;color:var(--gris);font:50
 .pie-ficha{margin-top:6px;font-size:14px;color:var(--gris)}
 .caption2{margin:14px 4px 0;color:var(--gris);font-size:15px;line-height:1.45}
 @media (max-width:600px){.fase-app{gap:22px}}
+.redes{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.redes .red{display:inline-block;padding:9px 16px;border:2px solid var(--tinta);border-radius:999px;background:var(--blanco);color:var(--tinta);font-weight:700;text-decoration:none;box-shadow:2px 2px 0 var(--tinta)}
+.redes .red:hover{background:var(--lima)}
 </style>
 </head>
 <body>
@@ -322,6 +325,7 @@ dialog .cerrar{margin-top:8px;background:none;border:0;color:var(--gris);font:50
     <h2>Contacto</h2>
     <p>Escríbenos para cualquier duda, sugerencia o para pedir acceso a la beta.</p>
     <button class="contacto-btn" id="abrir-contacto" type="button">Escribir a hola@favbest.es</button>
+    <p class="redes">Síguenos: <a class="red" href="https://www.instagram.com/favbest.es/" target="_blank" rel="noopener">📸 Instagram · @favbest.es</a></p>
     <dialog id="dlg-contacto" aria-labelledby="dlg-titulo">
       <h3 id="dlg-titulo">¿Cómo quieres escribirnos?</h3>
       <a class="op" href="mailto:hola@favbest.es">Correo del iPhone (Mail)</a>
@@ -337,7 +341,7 @@ dialog .cerrar{margin-top:8px;background:none;border:0;color:var(--gris);font:50
 <footer class="pie">
   <div class="wrap">
     <span>© 2026 Favbest</span>
-    <span><a href="/privacidad/">Privacidad</a> · <a href="#contacto">Contacto</a></span>
+    <span><a href="https://www.instagram.com/favbest.es/" target="_blank" rel="noopener">Instagram</a> · <a href="/privacidad/">Privacidad</a> · <a href="#contacto">Contacto</a></span>
   </div>
 </footer>
 
