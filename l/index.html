@@ -8,22 +8,29 @@
 <meta name="description" content="Alguien te ha pasado sus sitios favoritos de Favbest. Ábrelos en la app y guárdalos de un toque.">
 <meta property="og:title" content="Sitios de Favbest 💖">
 <meta property="og:description" content="Te han pasado sus restaurantes y bares favoritos. Guárdalos en Favbest de un toque.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/BricolageGrotesque_800ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/fonts/DMSans_700Bold.ttf" as="font" type="font/ttf" crossorigin>
 <style>
-:root{--lima:#D7FF3A;--tinta:#16121F;--chicle:#FF5FA2;--crema:#FFF7EC;--gris:#6B6575;--blanco:#fff;--display:'Bricolage Grotesque',Arial,sans-serif;--body:'DM Sans',Arial,sans-serif;color-scheme:light}
+/* Las mismas fuentes que lleva la app */
+@font-face{font-family:'Favbest Titulo';src:url(/fonts/BricolageGrotesque_700Bold.ttf) format('truetype');font-weight:700;font-display:block}
+@font-face{font-family:'Favbest Titulo';src:url(/fonts/BricolageGrotesque_800ExtraBold.ttf) format('truetype');font-weight:800;font-display:block}
+@font-face{font-family:'Favbest Texto';src:url(/fonts/DMSans_400Regular.ttf) format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:'Favbest Texto';src:url(/fonts/DMSans_500Medium.ttf) format('truetype');font-weight:500;font-display:block}
+@font-face{font-family:'Favbest Texto';src:url(/fonts/DMSans_700Bold.ttf) format('truetype');font-weight:700;font-display:block}
+:root{--lima:#D7FF3A;--tinta:#16121F;--chicle:#FF5FA2;--crema:#FFF7EC;--gris:#6B6575;--blanco:#fff;--display:'Favbest Titulo',sans-serif;--body:'Favbest Texto',sans-serif;color-scheme:light}
 *{box-sizing:border-box;margin:0}
 body{background:var(--crema);color:var(--tinta);font:17px/1.5 var(--body);-webkit-font-smoothing:antialiased}
-.wrap{max-width:560px;margin:0 auto;padding:22px 20px 140px}
+.wrap{max-width:560px;margin:0 auto;padding:22px 20px 0}
 .brand{display:flex;align-items:center;gap:10px;font:800 26px var(--display);letter-spacing:-.03em;text-decoration:none;color:inherit;margin-bottom:28px}
 h1{font:800 clamp(30px,8vw,40px)/1.08 var(--display);letter-spacing:-.02em;margin-bottom:10px}
 .sub{color:var(--gris);margin-bottom:22px}
 .sitio{display:flex;align-items:center;gap:14px;background:var(--blanco);border:2.5px solid var(--tinta);border-radius:18px;padding:14px;margin-bottom:12px;box-shadow:3px 3px 0 var(--tinta)}
 .n{flex:none;width:36px;height:36px;border:2.5px solid var(--tinta);border-radius:50%;display:grid;place-items:center;font:800 16px var(--display);background:var(--tinta);color:var(--crema)}
-.sitio b{display:block;font:700 18px/1.2 var(--display)}
-.sitio small{color:var(--gris);font-size:14px}
+.sitio b{display:block;font:700 17px/1.25 var(--display)}
+.sitio small{color:var(--gris);font:400 13px/1.4 var(--body)}
 .sitio .mapa{display:inline-block;margin-top:8px;padding:5px 12px;border:2px solid var(--tinta);border-radius:999px;background:var(--lima);color:var(--tinta);font:700 14px var(--body);text-decoration:none;box-shadow:2px 2px 0 var(--tinta)}
 .sitio .mapa:active{box-shadow:none;transform:translate(2px,2px)}
-.pie{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(transparent,var(--crema) 30%);padding:26px 20px 22px}
+.pie{position:sticky;bottom:0;background:linear-gradient(rgba(255,247,236,0),var(--crema) 26px);padding:26px 20px calc(18px + env(safe-area-inset-bottom))}
 .pie .in{max-width:560px;margin:0 auto;display:grid;gap:10px}
 .btn{display:block;text-align:center;text-decoration:none;font:700 18px var(--body);padding:15px;border:2.5px solid var(--tinta);border-radius:999px;box-shadow:3px 3px 0 var(--tinta);color:var(--tinta)}
 .btn.prin{background:var(--chicle)}.btn.sec{background:var(--blanco);font-size:16px;padding:12px}
