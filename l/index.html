@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+<title>Te han pasado sitios · Favbest</title>
+<meta name="description" content="Alguien te ha pasado sus sitios favoritos de Favbest. Ábrelos en la app y guárdalos de un toque.">
+<meta property="og:title" content="Sitios de Favbest 💖">
+<meta property="og:description" content="Te han pasado sus restaurantes y bares favoritos. Guárdalos en Favbest de un toque.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--lima:#D7FF3A;--tinta:#16121F;--chicle:#FF5FA2;--crema:#FFF7EC;--gris:#6B6575;--blanco:#fff;--display:'Bricolage Grotesque',Arial,sans-serif;--body:'DM Sans',Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+body{background:var(--crema);color:var(--tinta);font:17px/1.5 var(--body);-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:22px 20px 140px}
+.brand{display:flex;align-items:center;gap:10px;font:800 26px var(--display);letter-spacing:-.03em;text-decoration:none;color:inherit;margin-bottom:28px}
+h1{font:800 clamp(30px,8vw,40px)/1.08 var(--display);letter-spacing:-.02em;margin-bottom:10px}
+.sub{color:var(--gris);margin-bottom:22px}
+.sitio{display:flex;align-items:center;gap:14px;background:var(--blanco);border:2.5px solid var(--tinta);border-radius:18px;padding:14px;margin-bottom:12px;box-shadow:3px 3px 0 var(--tinta)}
+.n{flex:none;width:36px;height:36px;border:2.5px solid var(--tinta);border-radius:50%;display:grid;place-items:center;font:800 16px var(--display);background:var(--lima)}
+.sitio b{display:block;font:700 18px/1.2 var(--display)}
+.sitio small{color:var(--gris);font-size:14px}
+.sitio a{font-size:14px;font-weight:700}
+.pie{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(transparent,var(--crema) 30%);padding:26px 20px 22px}
+.pie .in{max-width:560px;margin:0 auto;display:grid;gap:10px}
+.btn{display:block;text-align:center;text-decoration:none;font:700 18px var(--body);padding:15px;border:2.5px solid var(--tinta);border-radius:999px;box-shadow:3px 3px 0 var(--tinta);color:var(--tinta)}
+.btn.prin{background:var(--chicle)}.btn.sec{background:var(--blanco);font-size:16px;padding:12px}
+.estado{color:var(--gris);padding:30px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="brand" href="/" aria-label="Favbest, inicio">
+    <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7.4-5.7-9.6-10C.7 8.6 2.6 4.4 6.4 4.1c2.2-.2 4 1 5.6 3 1.6-2 3.4-3.2 5.6-3 3.8.3 5.7 4.5 4 7.9C19.4 16.3 12 22 12 22z" fill="#FF5FA2" stroke="#16121F" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10.6" r="2.4" fill="#FFF7EC" stroke="#16121F" stroke-width="1.6"/></svg>
+    favbest
+  </a>
+  <h1 id="titulo">Te han pasado unos sitios 💖</h1>
+  <p class="sub" id="sub">Ábrelos en Favbest y guárdalos de un toque.</p>
+  <div id="lista"><p class="estado">Cargando…</p></div>
+</div>
+<div class="pie"><div class="in">
+  <a class="btn prin" id="abrir" href="#">Abrir en Favbest 💘</a>
+  <a class="btn sec" href="https://testflight.apple.com/join/BMzFFUXp">¿No tienes Favbest? Descárgala gratis</a>
+</div></div>
+<script>
+{
+  const SUPA = 'https://dznjdafmepjdnuejnlvo.supabase.co';
+  const KEY = 'sb_publishable_R-0jxinQ1T_a00Cl8z-qkQ_fz8S4xQB';
+  const c = (new URLSearchParams(location.search).get('c') || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m]);
+  document.getElementById('abrir').href = 'favest://l?c=' + c;
+  const lista = document.getElementById('lista');
+  if (!c) {
+    lista.innerHTML = '<p class="estado">Este enlace no está completo. Pide que te lo vuelvan a enviar.</p>';
+  } else {
+    fetch(SUPA + '/rest/v1/rpc/lista_compartida', {
+      method: 'POST',
+      headers: { apikey: KEY, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ p_id: c }),
+    })
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((filas) => {
+        const l = Array.isArray(filas) ? filas[0] : filas;
+        if (!l || !Array.isArray(l.sitios) || !l.sitios.length) throw 0;
+        const n = l.sitios.length;
+        document.getElementById('titulo').textContent = (l.autor ? `${l.autor} te ha pasado ${n} ${n === 1 ? 'sitio' : 'sitios'}` : `Te han pasado ${n} ${n === 1 ? 'sitio' : 'sitios'}`) + ' 💖';
+        lista.innerHTML = l.sitios
+          .map((s, i) => `<div class="sitio"><span class="n">${i + 1}</span><div><b>${esc(s.nombre)}</b><small>${[s.ciudad, s.rating ? '★ ' + Number(s.rating).toFixed(1).replace('.', ',') : ''].filter(Boolean).map(esc).join(' · ')}</small>${s.maps_url && /^https:\/\//.test(s.maps_url) ? `<br><a href="${esc(s.maps_url)}">Ver en el mapa ↗</a>` : ''}</div></div>`)
+          .join('');
+      })
+      .catch(() => {
+        lista.innerHTML = '<p class="estado">Este enlace ya no funciona. Pide que te lo vuelvan a enviar.</p>';
+      });
+  }
+}
+</script>
+<script data-goatcounter="https://favbest.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

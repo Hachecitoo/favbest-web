@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["G7LDDPRXCZ.com.favbest.app"],
+        "components": [
+          { "/": "/l", "comment": "Listas compartidas" },
+          { "/": "/l/*", "comment": "Listas compartidas" }
+        ]
+      }
+    ]
+  }
+}
