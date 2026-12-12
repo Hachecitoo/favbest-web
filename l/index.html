@@ -18,7 +18,7 @@ body{background:var(--crema);color:var(--tinta);font:17px/1.5 var(--body);-webki
 h1{font:800 clamp(30px,8vw,40px)/1.08 var(--display);letter-spacing:-.02em;margin-bottom:10px}
 .sub{color:var(--gris);margin-bottom:22px}
 .sitio{display:flex;align-items:center;gap:14px;background:var(--blanco);border:2.5px solid var(--tinta);border-radius:18px;padding:14px;margin-bottom:12px;box-shadow:3px 3px 0 var(--tinta)}
-.n{flex:none;width:36px;height:36px;border:2.5px solid var(--tinta);border-radius:50%;display:grid;place-items:center;font:800 16px var(--display);background:var(--lima)}
+.n{flex:none;width:36px;height:36px;border:2.5px solid var(--tinta);border-radius:50%;display:grid;place-items:center;font:800 16px var(--display);background:var(--tinta);color:var(--crema)}
 .sitio b{display:block;font:700 18px/1.2 var(--display)}
 .sitio small{color:var(--gris);font-size:14px}
 .sitio .mapa{display:inline-block;margin-top:8px;padding:5px 12px;border:2px solid var(--tinta);border-radius:999px;background:var(--lima);color:var(--tinta);font:700 14px var(--body);text-decoration:none;box-shadow:2px 2px 0 var(--tinta)}
@@ -65,9 +65,10 @@ h1{font:800 clamp(30px,8vw,40px)/1.08 var(--display);letter-spacing:-.02em;margi
         const l = Array.isArray(filas) ? filas[0] : filas;
         if (!l || !Array.isArray(l.sitios) || !l.sitios.length) throw 0;
         const n = l.sitios.length;
+        if (n === 1) document.getElementById('sub').textContent = 'Ábrelo en Favbest y guárdalo de un toque.';
         document.getElementById('titulo').textContent = (l.autor ? `${l.autor} te ha pasado ${n} ${n === 1 ? 'sitio' : 'sitios'}` : `Te han pasado ${n} ${n === 1 ? 'sitio' : 'sitios'}`) + ' 💖';
         lista.innerHTML = l.sitios
-          .map((s, i) => `<div class="sitio"><span class="n">${i + 1}</span><div><b>${esc(s.nombre)}</b><small>${[s.ciudad, s.rating ? '★ ' + Number(s.rating).toFixed(1).replace('.', ',') : ''].filter(Boolean).map(esc).join(' · ')}</small>${s.maps_url && /^https:\/\//.test(s.maps_url) ? `<br><a class="mapa" href="${esc(s.maps_url)}">📍 Ver en el mapa ↗\uFE0E</a>` : ''}</div></div>`)
+          .map((s, i) => `<div class="sitio"><span class="n">${i + 1}</span><div><b>${esc(s.nombre)}</b><small>${[s.ciudad, s.rating ? '★ ' + Number(s.rating).toFixed(1).replace('.', ',') : ''].filter(Boolean).map(esc).join(' · ')}</small>${s.maps_url && /^https:\/\//.test(s.maps_url) ? `<br><a class="mapa" href="${esc(s.maps_url)}">🗺️ Ver en el mapa</a>` : ''}</div></div>`)
           .join('');
       })
       .catch(() => {
