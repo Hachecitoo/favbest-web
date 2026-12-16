@@ -45,6 +45,7 @@ section{padding:104px 0;border-bottom:1px solid var(--linea)}
 .hero p.lead{font-size:21px;color:var(--gris);margin-top:26px}
 .lema{margin-top:22px;font-family:var(--display);font-weight:700;font-size:20px}
 .lema span{color:var(--chicle)}
+.novedad-pill{display:inline-block;margin-top:16px;background:var(--lima);border:2px solid var(--tinta);border-radius:99px;padding:8px 16px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:3px 3px 0 var(--tinta)}
 .nota-beta{margin-top:18px;font-size:14px;color:var(--gris)}
 .blob{position:absolute;border-radius:50%;z-index:-1}
 .b1{width:420px;height:420px;background:var(--lima);right:-150px;bottom:-170px;opacity:.5}
@@ -111,10 +112,13 @@ section{padding:104px 0;border-bottom:1px solid var(--linea)}
 .pie-ficha{margin-top:6px;font-size:14px;color:var(--gris)}
 .caption2{margin:16px 4px 0;color:var(--gris);font-size:15px;line-height:1.45}
 /* Novedades */
-.destacado{margin-top:52px;background:var(--lima);border:2px solid var(--tinta);border-radius:24px;padding:34px;box-shadow:6px 6px 0 var(--tinta);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.destacado{margin-top:0;background:var(--lima);border:2px solid var(--tinta);border-radius:24px;padding:34px;box-shadow:6px 6px 0 var(--tinta);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
 .destacado .etq{margin-bottom:14px;background:var(--chicle)}
 .destacado h3{font-size:clamp(26px,3.6vw,38px);margin-bottom:12px}
 .destacado p{margin:0 0 10px;font-size:17px}
+.destacado .redes{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;font-weight:700}
+.destacado .redes span{background:var(--blanco);border:2px solid var(--tinta);border-radius:99px;padding:4px 12px;font-size:15px}
+.destacado .redes .flecha{background:none;border:0;padding:0;font-size:22px}
 .destacado .pasos{display:flex;flex-direction:column;gap:10px}
 .destacado .pasos div{background:var(--blanco);border:2px solid var(--tinta);border-radius:16px;padding:12px 16px;font-weight:700;box-shadow:3px 3px 0 var(--tinta)}
 @media(max-width:760px){.destacado{grid-template-columns:1fr;padding:24px}}
@@ -140,7 +144,7 @@ section{padding:104px 0;border-bottom:1px solid var(--linea)}
 .faq[open] summary::after{content:"–"}
 .faq p{margin:12px 0 0;color:var(--gris)}
 .faq p:empty{display:none}
-.pasos-faq{margin:12px 0 0 22px;color:var(--gris)}
+.pasos-faq{margin:12px 0 0;padding-left:24px;color:var(--gris)}
 .pasos-faq li{margin:6px 0;padding-left:4px}
 .pasos-faq li::marker{color:var(--chicle);font-weight:800}
 /* Contacto */
@@ -202,6 +206,7 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
         <a class="btn sec2" href="#como">Ver cómo funciona</a>
       </div>
       <p class="nota-beta">Gratis. Android llegará pronto.</p>
+      <a class="novedad-pill" href="#compartir-directo">🆕 Muy pronto: comparte directo desde Instagram y TikTok →</a>
     </div>
     <div class="movil" aria-label="Ejemplo de la pantalla de añadir un sitio">
       <div class="barra"><svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7.4-5.7-9.6-10C.7 8.6 2.6 4.4 6.4 4.1c2.2-.2 4 1 5.6 3 1.6-2 3.4-3.2 5.6-3 3.8.3 5.7 4.5 4 7.9C19.4 16.3 12 22 12 22z" fill="#FF5FA2" stroke="#16121F" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10.6" r="2.4" fill="#FFF7EC" stroke="#16121F" stroke-width="1.6"/></svg> Añadir sitio</div>
@@ -217,6 +222,22 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
   </div>
 </section>
 
+<section id="comparte-ya" style="padding:56px 0"><div class="wrap">
+<div class="destacado" id="compartir-directo">
+      <div>
+        <span class="etq">Muy pronto · próxima actualización</span>
+        <h3>📲 Comparte directo desde Instagram y TikTok</h3>
+        <div class="redes"><span>📸 Instagram</span><span>🎵 TikTok</span><span class="flecha">→</span><span>💖 Favbest</span></div>
+        <p>Sin copiar enlaces. Ves un reel, pulsas «Compartir» y eliges Favbest: el sitio se guarda solo.</p>
+        <p><strong>Sin copiar y pegar nada.</strong> Llega con la próxima actualización de la app.</p>
+      </div>
+      <div class="pasos">
+        <div>1 · Ves el reel en Instagram o TikTok</div>
+        <div>2 · Pulsas Compartir → Favbest</div>
+        <div>3 · Listo, guardado 💖</div>
+      </div>
+    </div>
+</div></section>
 <section id="como">
   <div class="wrap">
     <span class="etq">Cómo funciona</span>
@@ -322,19 +343,6 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
   <div class="wrap">
     <span class="etq">Novedades</span>
     <h2>Lo que ya puedes hacer</h2>
-    <div class="destacado">
-      <div>
-        <span class="etq">Muy pronto · próxima actualización</span>
-        <h3>📲 Comparte directo desde Instagram y TikTok</h3>
-        <p>Sin copiar enlaces. Ves un reel, pulsas «Compartir» y eliges Favbest: el sitio se guarda solo.</p>
-        <p>Llega con la próxima actualización de la app.</p>
-      </div>
-      <div class="pasos">
-        <div>1 · Ves el reel en Instagram o TikTok</div>
-        <div>2 · Pulsas Compartir → Favbest</div>
-        <div>3 · Listo, guardado 💖</div>
-      </div>
-    </div>
     <div class="tarjetas">
       <div><h3>💬 Compártelos por WhatsApp o email</h3><p>¿Quieres enseñarle a alguien tus sitios guardados? Mándaselos desde la app por WhatsApp o por email, en un par de toques.</p></div>
       <div><h3>✈️ Guarda para tu próximo viaje</h3><p>Guarda reels o restaurantes de otras ciudades y países. Cuando llegues allí, Favbest te los tiene listos para elegir dónde ir.</p></div>
