@@ -69,11 +69,14 @@ section{padding:104px 0;border-bottom:1px solid var(--linea)}
 .nota{margin-top:30px;font-size:15px;color:var(--gris)}
 /* Tu lista (tarjetas apiladas) */
 .lista-grid{display:grid;grid-template-columns:1fr 380px;gap:64px;align-items:center}
-.pila{position:relative;height:470px}
+.pila{position:relative;height:610px}
 .pc{position:absolute;left:0;right:0;height:180px;border:2px solid var(--tinta);border-radius:22px;background:var(--blanco);padding:22px;box-shadow:6px 6px 0 var(--tinta)}
 .pc1{top:0;transform:rotate(-3deg);background:#FFE3EF}
 .pc2{top:138px;transform:rotate(2deg)}
 .pc3{top:276px;transform:rotate(-1deg);background:var(--chicle)}
+.pc4{top:414px;transform:rotate(2deg);background:var(--tinta);color:var(--crema)}
+.pc.pc4 p{color:#C9C2D3}
+.pc4 .tg{color:var(--tinta)}
 .pc .tg{display:inline-block;border:2px solid var(--tinta);border-radius:99px;padding:2px 12px;font-size:13px;font-weight:700;background:#fff}
 .pc h3{margin-top:12px}
 .pc p{font-size:15px;color:var(--gris);margin-top:4px}
@@ -154,7 +157,7 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
   nav a:not(.btn){display:none}
   .movil{transform:none}
   .cta-caja{padding:36px 24px}
-  .pila{height:440px}
+  .pila{height:590px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
@@ -179,9 +182,9 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
   <div class="blob b2" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="etq">Para amantes de la comida</span>
+      <span class="etq">Para amantes de la comida… y de la noche</span>
       <h1>Lo viste. <mark>Lo guardas.</mark> Lo vives.</h1>
-      <p class="lead">Pega el enlace de un reel de Instagram o TikTok, o el del perfil del restaurante, y Favbest lo guarda por ti con su dirección, su foto y un mapa.</p>
+      <p class="lead">Pega el enlace de un reel de Instagram o TikTok, o el del perfil del restaurante o del bar, y Favbest lo guarda por ti con su dirección, su foto y un mapa.</p>
       <p class="lema">Pega el enlace. <span>Nosotros hacemos el resto.</span></p>
       <div class="btn-row">
         <a class="btn" href="https://testflight.apple.com/join/BMzFFUXp" target="_blank" rel="noopener">Probar la beta en iPhone</a>
@@ -208,11 +211,11 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
     <span class="etq">Cómo funciona</span>
     <h2>Del reel a tu lista en tres pasos</h2>
     <div class="pasos">
-      <div class="paso"><span class="n">1</span><h3>Pega el enlace</h3><p>Copia el link de un reel o del perfil del restaurante, en Instagram o TikTok.</p><div class="ej">🔗 instagram.com/reel/…</div></div>
-      <div class="paso"><span class="n">2</span><h3>Confirma el sitio</h3><p>Favbest propone el restaurante con dirección y foto.</p><div class="ej">📍 La Once Mil · Madrid</div></div>
+      <div class="paso"><span class="n">1</span><h3>Pega el enlace</h3><p>Copia el link de un reel o del perfil del restaurante o del bar, en Instagram o TikTok.</p><div class="ej">🔗 instagram.com/reel/…</div></div>
+      <div class="paso"><span class="n">2</span><h3>Confirma el sitio</h3><p>Favbest propone el sitio con dirección y foto.</p><div class="ej">📍 La Once Mil · Madrid</div></div>
       <div class="paso"><span class="n">3</span><h3>Vívelo</h3><p>Ábrelo en el mapa, ve, puntúalo y si repetirías, añádelo a tu 💘 Top.</p><div class="ej">💘 Top · 1 sitio</div></div>
     </div>
-    <p class="nota">¿Te lo recomendó un amigo? Búscalo con el <strong>+</strong> y guárdalo también.</p>
+    <p class="nota">¿Conoces un sitio que no viste en un reel? Búscalo con el <strong>+</strong> y guárdalo también.</p>
   </div>
 </section>
 
@@ -226,12 +229,14 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
         <li>👀 Pendientes: los que quieres probar</li>
         <li>✅ Fichados: los que ya visitaste</li>
         <li>💘 Top: los que repetirías</li>
+        <li>🍸 Noche: tus bares y copas, en su propia lista</li>
       </ul>
     </div>
     <div class="pila" aria-hidden="true">
       <div class="pc pc1"><span class="tg">👀 Pendientes</span><h3>La Once Mil</h3><p>Madrid · guardado hace 2 días</p></div>
       <div class="pc pc2"><span class="tg">✅ Fichados</span><h3>Tapas en La Latina</h3><p>Fichado el sábado · 9/10</p></div>
       <div class="pc pc3"><span class="tg">💘 Top</span><h3>Brunch en Chueca</h3><p>Repetiría sin dudarlo</p></div>
+      <div class="pc pc4"><span class="tg">🍸 Noche</span><h3>Cóctel en Malasaña</h3><p>Bares y copas, aparte de tu lista de comer</p></div>
     </div>
   </div>
 </section>
@@ -293,10 +298,10 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
           <div class="chips2"><span class="on">🔥 Próximo plan · 5</span></div>
           <div class="fila2"><div class="th" style="background:#FF5FA2">🥩</div><div><b>Tinkuy</b><small>Peruano · Madrid · €€</small><div class="est">🔥 Faltan 2 días</div></div></div>
           <div class="fila2"><div class="th" style="background:#D7FF3A">🍔</div><div><b>Smash Club</b><small>Hamburguesas · Madrid · €</small><div class="est">💘 Top · ★ 4,6</div></div></div>
-          <div class="fila2" style="background:var(--lima)"><div style="flex:1"><b>🎲 ¿No sabes dónde ir hoy?</b><small style="color:var(--tinta)">Elegimos uno de tus pendientes</small></div></div>
+          <div class="fila2" style="background:var(--tinta);color:var(--crema)"><div class="th" style="background:#FF5FA2">🍸</div><div style="flex:1"><b>Noche · bares y copas</b><small style="color:#C9C2D3">Tu lista de bares, aparte</small></div></div>
           <span class="btn2">¡Vamos! →</span>
         </div>
-        <p class="caption2">Inicio: tu próximo plan con su cuenta atrás, tu Top y un dado para decidir por ti.</p>
+        <p class="caption2">Inicio: tu próximo plan con su cuenta atrás, tu Top y tu lista de Noche.</p>
       </figure>
     </div>
   </div>
@@ -310,6 +315,7 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
       <div><h3>💬 Compártelos por WhatsApp o email</h3><p>¿Quieres enseñarle a alguien tus sitios guardados? Mándaselos desde la app por WhatsApp o por email, en un par de toques.</p></div>
       <div><h3>✈️ Guarda para tu próximo viaje</h3><p>Guarda reels o restaurantes de otras ciudades y países. Cuando llegues allí, Favbest te los tiene listos para elegir dónde ir.</p></div>
       <div><h3>🔗 Desde un reel o un perfil</h3><p>Pega el link de un reel o el del perfil del propio restaurante. Leemos su bio y su web para encontrarlo.</p></div>
+      <div><h3>🍸 Bares y noche</h3><p>Guarda también bares y coctelerías. Márcalos como Noche y tendrás su propia lista, aparte de tus Pendientes y Fichados.</p></div>
       <div><h3>🔥 Próximo plan, con fecha</h3><p>Elige el día y la hora y verás la cuenta atrás. Pasado ese día, vuelve solo a su lista.</p></div>
       <div><h3>📍 Avisos al pasar cerca</h3><p>Si pasas al lado de uno de tus sitios, te avisamos y te decimos en qué lista lo tienes.</p></div>
       <div><h3>🗺️ Mapa con buscador</h3><p>Busca tus sitios por nombre, calle o cuenta, y filtra por lista y precio.</p></div>
