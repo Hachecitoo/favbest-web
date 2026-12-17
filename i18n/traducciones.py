@@ -191,7 +191,7 @@ T = [
 ("'¡Copiada!'","'Copied!'","'Copié !'"),
 ]
 T += [
-("Novedad · muy pronto","New · coming soon","Nouveauté · bientôt"),
+("Novedad · ya disponible","New · available now","Nouveauté · disponible"),
 ("👥 Amigos: compartid vuestros sitios","👥 Friends: share your places","👥 Amis : partagez vos lieux"),
 ("Busca a un amigo por su nick, mándale una solicitud y, cuando la acepte, podréis veros los sitios que queráis compartir. Tú decides qué ve cada persona.","Look up a friend by their nickname, send them a request and, once they accept, you can see the places you choose to share. You decide what each person sees.","Cherche un ami par son pseudo, envoie-lui une demande et, quand il l'accepte, vous pouvez voir les lieux que vous choisissez de partager. C'est toi qui décides ce que chacun voit."),
 ("<b>Búscalo por su nick.</b> Escribes su nick y la app te avisa al momento si existe.","<b>Find them by nickname.</b> Type their nickname and the app tells you right away whether it exists.","<b>Cherche-le par son pseudo.</b> Tu écris son pseudo et l'app te dit tout de suite s'il existe."),
@@ -209,9 +209,9 @@ T += [
 ("<div><b>Noche</b></div><div class=\"est\">Sí</div>","<div><b>Night out</b></div><div class=\"est\">Yes</div>","<div><b>Soirée</b></div><div class=\"est\">Oui</div>"),
 ("Madrid · Pendiente</small>","Madrid · Pending</small>","Madrid · En attente</small>"),
 (">Guardar en mi lista</span>",">Save to my list</span>",">Enregistrer dans ma liste</span>"),
-("👥 Amigos por nick (muy pronto)","👥 Friends by nickname (coming soon)","👥 Amis par pseudo (bientôt)"),
+("👥 Amigos por nick","👥 Friends by nickname","👥 Amis par pseudo"),
 ("Añade amigos con su nick y elige qué sitios ve cada uno. Tú decides y puedes dejarlo cuando quieras.","Add friends by nickname and choose which places each one sees. You decide, and you can stop anytime.","Ajoute des amis par pseudo et choisis quels lieux chacun voit. C'est toi qui décides et tu peux arrêter quand tu veux."),
-("¿Cómo añado amigos y comparto sitios? (muy pronto)","How do I add friends and share places? (coming soon)","Comment ajouter des amis et partager des lieux ? (bientôt)"),
+("¿Cómo añado amigos y comparto sitios?","How do I add friends and share places?","Comment ajouter des amis et partager des lieux ?"),
 ("En Inicio, pulsa «👥 Amigos», debajo de tu nombre.","On Home, tap «👥 Friends», under your name.","Sur Accueil, touche «👥 Amis», sous ton nom."),
 ("Escribe el nick de tu amigo: te avisamos si existe.","Type your friend's nickname: we'll tell you if it exists.","Écris le pseudo de ton ami : on te dit s'il existe."),
 ("Pulsa «Enviar solicitud» y espera a que la acepte.","Tap «Send request» and wait for them to accept.","Touche «Envoyer la demande» et attends qu'il l'accepte."),
