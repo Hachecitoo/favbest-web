@@ -162,6 +162,16 @@ dialog::backdrop{background:rgba(22,18,31,.45)}
 dialog h3{margin-bottom:12px}
 dialog .op{display:block;width:100%;text-align:left;padding:14px 16px;margin:8px 0;border-radius:14px;border:1px solid var(--linea);background:var(--crema);font:600 16px var(--body);color:var(--tinta);text-decoration:none;cursor:pointer}
 dialog .cerrar{margin-top:8px;background:none;border:0;color:var(--gris);font:500 15px var(--body);cursor:pointer;width:100%}
+.amigos-caja{background:var(--blanco);border:2px solid var(--tinta);border-radius:24px;padding:34px;box-shadow:6px 6px 0 var(--tinta);display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.amigos-caja .etq{background:var(--chicle);margin-bottom:14px}
+.amigos-caja .lead2{font-size:18px;margin:14px 0}
+.pasos-amigos{margin:14px 0;padding-left:24px}
+.pasos-amigos li{margin:10px 0;padding-left:4px}
+.pasos-amigos li::marker{color:var(--chicle);font-weight:800}
+.priv-amigos{font-size:15px;color:var(--gris);background:var(--crema);border:2px solid var(--linea);border-radius:14px;padding:12px 14px}
+.amigos-tel{display:flex;flex-direction:column;gap:18px;align-items:center}
+.amigos-tel .tel{width:100%;max-width:320px}
+@media(max-width:900px){.amigos-caja{grid-template-columns:1fr;padding:24px}}
 .langbar{background:var(--tinta);color:var(--crema);font-size:14px}
 .langbar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:6px;padding-top:7px;padding-bottom:7px}
 .langbar a{color:var(--crema);text-decoration:none;font-weight:700;padding:2px 10px;border-radius:99px;opacity:.75}
@@ -246,6 +256,39 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
         <div>3 · Listo, guardado 💖</div>
       </div>
     </div>
+</div></section>
+<section id="amigos" style="padding:56px 0"><div class="wrap">
+<div class="amigos-caja">
+  <div class="amigos-txt">
+    <span class="etq">Novedad · muy pronto</span>
+    <h2>👥 Amigos: compartid vuestros sitios</h2>
+    <p class="lead2">Busca a un amigo por su nick, mándale una solicitud y, cuando la acepte, podréis veros los sitios que queráis compartir. Tú decides qué ve cada persona.</p>
+    <ol class="pasos-amigos">
+      <li><b>Búscalo por su nick.</b> Escribes su nick y la app te avisa al momento si existe.</li>
+      <li><b>Envía la solicitud.</b> Tu amigo la acepta o la rechaza desde su pantalla de Amigos.</li>
+      <li><b>Elige qué compartes.</b> Con interruptores: Pendientes, Fichados y Noche. Empieza todo apagado y lo enciendes tú, amigo a amigo.</li>
+      <li><b>Guárdalo con un toque.</b> Si un amigo te comparte un sitio que te gusta, lo añades a tu lista con «Guardar en mi lista».</li>
+    </ol>
+    <p class="priv-amigos">🔒 Nunca se muestra tu email ni tu nombre real, solo tu nick. Puedes dejar de ser amigos, bloquear o denunciar cuando quieras.</p>
+  </div>
+  <div class="amigos-tel">
+    <div class="tel">
+      <div class="cab"><b>Amigos 👥</b><span class="pild">Cerrar</span></div>
+      <div class="campo">@lucia.madrid</div>
+      <div class="hallado">✅ @lucia.madrid existe. Ya puedes enviarle la solicitud.</div>
+      <span class="btn2">Enviar solicitud</span>
+      <div class="fila2"><div><b>Tus amigos (2)</b><small>Te comparte: Pendientes · Noche</small></div></div>
+    </div>
+    <div class="tel">
+      <div class="cab"><b>Lo que ve @lucia.madrid de ti</b></div>
+      <div class="fila2"><div><b>Pendientes</b></div><div class="est">Sí</div></div>
+      <div class="fila2"><div><b>Fichados</b></div><div class="est">No</div></div>
+      <div class="fila2"><div><b>Noche</b></div><div class="est">Sí</div></div>
+      <div class="fila2" style="background:var(--lima)"><div><b>Bar Neón</b><small>Madrid · Pendiente</small></div></div>
+      <span class="btn2">Guardar en mi lista</span>
+    </div>
+  </div>
+</div>
 </div></section>
 <section id="como">
   <div class="wrap">
@@ -355,6 +398,7 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
     <div class="tarjetas">
       <div><h3>💬 Compártelos por WhatsApp o email</h3><p>¿Quieres enseñarle a alguien tus sitios guardados? Mándaselos desde la app por WhatsApp o por email, en un par de toques.</p></div>
       <div><h3>✈️ Guarda para tu próximo viaje</h3><p>Guarda reels o restaurantes de otras ciudades y países. Cuando llegues allí, Favbest te los tiene listos para elegir dónde ir.</p></div>
+      <div><h3>👥 Amigos por nick (muy pronto)</h3><p>Añade amigos con su nick y elige qué sitios ve cada uno. Tú decides y puedes dejarlo cuando quieras.</p></div>
       <div><h3>🔗 Desde un reel o un perfil</h3><p>Pega el link de un reel o el del perfil del propio restaurante. Leemos su bio y su web para encontrarlo.</p></div>
       <div><h3>🍸 Bares y noche</h3><p>Guarda también bares y coctelerías. Márcalos como Noche y tendrás su propia lista, aparte de tus Pendientes y Fichados.</p></div>
       <div><h3>🔥 Próximo plan, con fecha</h3><p>Elige el día y la hora y verás la cuenta atrás. Pasado ese día, vuelve solo a su lista.</p></div>
@@ -402,6 +446,8 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
       <details class="faq"><summary>¿Cómo comparto mis restaurantes con alguien?</summary><p></p><ol class="pasos-faq"><li>Entra en Guardados.</li><li>Pulsa «Compartir varios» y elige los sitios.</li><li>Envíalos por WhatsApp o por email.</li></ol></details>
       <details class="faq"><summary>¿Cómo guardo sitios para un viaje?</summary><p></p><ol class="pasos-faq"><li>Guarda los reels o restaurantes de esa ciudad o país como cualquier otro.</li><li>Cuando llegues, cambia la ciudad para ver solo los sitios de allí.</li><li>Abre el mapa o pulsa «Cómo llegar» para ir en Apple Maps o Google Maps.</li></ol></details>
       <details class="faq"><summary>¿Cómo activo Face ID para proteger mi lista?</summary><p></p><ol class="pasos-faq"><li>Abre tu Perfil y pulsa ⚙️ Ajustes.</li><li>En Seguridad, activa Face ID, Touch ID o huella.</li><li>Desde ese momento, tu lista se bloquea al salir de la app.</li></ol></details>
+      <details class="faq"><summary>¿Cómo añado amigos y comparto sitios? (muy pronto)</summary><p></p><ol class="pasos-faq"><li>En Inicio, pulsa «👥 Amigos», debajo de tu nombre.</li><li>Escribe el nick de tu amigo: te avisamos si existe.</li><li>Pulsa «Enviar solicitud» y espera a que la acepte.</li><li>Entra en su ficha y elige qué ve de ti: Pendientes, Fichados o Noche.</li><li>Cuando te comparta sitios, pulsa «Guardar en mi lista» en el que te guste.</li></ol></details>
+      <details class="faq"><summary>¿Quién ve mis sitios? (amigos)</summary><p>Solo los amigos que hayas aceptado, y solo las categorías que actives para cada uno. Todo empieza apagado. Nunca mostramos tu email ni tu nombre real: solo tu nick. Puedes dejar de ser amigos, bloquear o denunciar a alguien cuando quieras.</p></details>
       <details class="faq"><summary>¿Cómo cambio el idioma?</summary><p></p><ol class="pasos-faq"><li>Abre tu Perfil y pulsa ⚙️ Ajustes.</li><li>Elige español, inglés o francés.</li></ol></details>
       <details class="faq"><summary>¿Cómo borro mi cuenta?</summary><p></p><ol class="pasos-faq"><li>Abre tu Perfil y pulsa ⚙️ Ajustes.</li><li>Elige «Eliminar cuenta» y confirma.</li><li>Se borran tu cuenta y tus fotos. Si necesitas ayuda, escribe a hola@favbest.es.</li></ol></details>
       <details class="faq"><summary>¿En qué idiomas está?</summary><p>En español, inglés y francés.</p></details>

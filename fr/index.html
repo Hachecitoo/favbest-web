@@ -163,6 +163,16 @@ dialog::backdrop{background:rgba(22,18,31,.45)}
 dialog h3{margin-bottom:12px}
 dialog .op{display:block;width:100%;text-align:left;padding:14px 16px;margin:8px 0;border-radius:14px;border:1px solid var(--linea);background:var(--crema);font:600 16px var(--body);color:var(--tinta);text-decoration:none;cursor:pointer}
 dialog .cerrar{margin-top:8px;background:none;border:0;color:var(--gris);font:500 15px var(--body);cursor:pointer;width:100%}
+.amigos-caja{background:var(--blanco);border:2px solid var(--tinta);border-radius:24px;padding:34px;box-shadow:6px 6px 0 var(--tinta);display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.amigos-caja .etq{background:var(--chicle);margin-bottom:14px}
+.amigos-caja .lead2{font-size:18px;margin:14px 0}
+.pasos-amigos{margin:14px 0;padding-left:24px}
+.pasos-amigos li{margin:10px 0;padding-left:4px}
+.pasos-amigos li::marker{color:var(--chicle);font-weight:800}
+.priv-amigos{font-size:15px;color:var(--gris);background:var(--crema);border:2px solid var(--linea);border-radius:14px;padding:12px 14px}
+.amigos-tel{display:flex;flex-direction:column;gap:18px;align-items:center}
+.amigos-tel .tel{width:100%;max-width:320px}
+@media(max-width:900px){.amigos-caja{grid-template-columns:1fr;padding:24px}}
 .langbar{background:var(--tinta);color:var(--crema);font-size:14px}
 .langbar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:6px;padding-top:7px;padding-bottom:7px}
 .langbar a{color:var(--crema);text-decoration:none;font-weight:700;padding:2px 10px;border-radius:99px;opacity:.75}
@@ -247,6 +257,39 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
         <div>3 · C'est fait, enregistré 💖</div>
       </div>
     </div>
+</div></section>
+<section id="amigos" style="padding:56px 0"><div class="wrap">
+<div class="amigos-caja">
+  <div class="amigos-txt">
+    <span class="etq">Nouveauté · bientôt</span>
+    <h2>👥 Amis : partagez vos lieux</h2>
+    <p class="lead2">Cherche un ami par son pseudo, envoie-lui une demande et, quand il l'accepte, vous pouvez voir les lieux que vous choisissez de partager. C'est toi qui décides ce que chacun voit.</p>
+    <ol class="pasos-amigos">
+      <li><b>Cherche-le par son pseudo.</b> Tu écris son pseudo et l'app te dit tout de suite s'il existe.</li>
+      <li><b>Envoie la demande.</b> Ton ami l'accepte ou la refuse depuis son écran Amis.</li>
+      <li><b>Choisis ce que tu partages.</b> Avec des interrupteurs : En attente, Validés et Soirée. Tout démarre désactivé et tu l'actives, ami par ami.</li>
+      <li><b>Enregistre-le en un geste.</b> Si un ami partage un lieu qui te plaît, ajoute-le à ta liste avec «Enregistrer dans ma liste».</li>
+    </ol>
+    <p class="priv-amigos">🔒 Ton e-mail et ton vrai nom ne sont jamais affichés, seulement ton pseudo. Tu peux retirer un ami, bloquer ou signaler quand tu veux.</p>
+  </div>
+  <div class="amigos-tel">
+    <div class="tel">
+      <div class="cab"><b>Amis 👥</b><span class="pild">Fermer</span></div>
+      <div class="campo">@lucia.madrid</div>
+      <div class="hallado">✅ @lucia.madrid existe. Tu peux lui envoyer la demande.</div>
+      <span class="btn2">Envoyer la demande</span>
+      <div class="fila2"><div><b>Tes amis (2)</b><small>Partage avec toi : En attente · Soirée</small></div></div>
+    </div>
+    <div class="tel">
+      <div class="cab"><b>Ce que @lucia.madrid voit de toi</b></div>
+      <div class="fila2"><div><b>En attente</b></div><div class="est">Oui</div></div>
+      <div class="fila2"><div><b>Validés</b></div><div class="est">Non</div></div>
+      <div class="fila2"><div><b>Soirée</b></div><div class="est">Oui</div></div>
+      <div class="fila2" style="background:var(--lima)"><div><b>Bar Neón</b><small>Madrid · En attente</small></div></div>
+      <span class="btn2">Enregistrer dans ma liste</span>
+    </div>
+  </div>
+</div>
 </div></section>
 <section id="como">
   <div class="wrap">
@@ -356,6 +399,7 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
     <div class="tarjetas">
       <div><h3>💬 Partage-les par WhatsApp ou e-mail</h3><p>Tu veux montrer tes lieux enregistrés à quelqu'un ? Envoie-les depuis l'app par WhatsApp ou par e-mail, en quelques touches.</p></div>
       <div><h3>✈️ Enregistre pour ton prochain voyage</h3><p>Enregistre des réels ou des restaurants d'autres villes et pays. Une fois là-bas, Favbest te les a préparés pour choisir où aller.</p></div>
+      <div><h3>👥 Amis par pseudo (bientôt)</h3><p>Ajoute des amis par pseudo et choisis quels lieux chacun voit. C'est toi qui décides et tu peux arrêter quand tu veux.</p></div>
       <div><h3>🔗 Depuis un réel ou un profil</h3><p>Colle le lien d'un réel ou du profil du restaurant. On lit sa bio et son site pour le retrouver.</p></div>
       <div><h3>🍸 Bars et soirées</h3><p>Enregistre aussi des bars et des cocktails bars. Marque-les comme Soirée et tu auras leur propre liste, à part de tes En attente et Validés.</p></div>
       <div><h3>🔥 Prochain plan, avec une date</h3><p>Choisis le jour et l'heure et tu verras le compte à rebours. Une fois ce jour passé, il retourne tout seul dans sa liste.</p></div>
@@ -403,6 +447,8 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
       <details class="faq"><summary>Comment partager mes restaurants avec quelqu'un ?</summary><p></p><ol class="pasos-faq"><li>Va dans Enregistrés.</li><li>Touche «Partager plusieurs» et choisis les lieux.</li><li>Envoie-les par WhatsApp ou par e-mail.</li></ol></details>
       <details class="faq"><summary>Comment enregistrer des lieux pour un voyage ?</summary><p></p><ol class="pasos-faq"><li>Enregistre les réels ou restaurants de cette ville ou de ce pays comme n'importe quel autre.</li><li>Une fois sur place, change de ville pour ne voir que les lieux de là-bas.</li><li>Ouvre la carte ou touche «Itinéraire» pour y aller avec Apple Plans ou Google Maps.</li></ol></details>
       <details class="faq"><summary>Comment activer Face ID pour protéger ma liste ?</summary><p></p><ol class="pasos-faq"><li>Ouvre ton Profil et touche ⚙️ Réglages.</li><li>Dans Sécurité, active Face ID, Touch ID ou l'empreinte.</li><li>À partir de là, ta liste se verrouille quand tu quittes l'app.</li></ol></details>
+      <details class="faq"><summary>Comment ajouter des amis et partager des lieux ? (bientôt)</summary><p></p><ol class="pasos-faq"><li>Sur Accueil, touche «👥 Amis», sous ton nom.</li><li>Écris le pseudo de ton ami : on te dit s'il existe.</li><li>Touche «Envoyer la demande» et attends qu'il l'accepte.</li><li>Ouvre sa fiche et choisis ce qu'il voit de toi : En attente, Validés ou Soirée.</li><li>Quand il partage des lieux avec toi, touche «Enregistrer dans ma liste» sur celui qui te plaît.</li></ol></details>
+      <details class="faq"><summary>Qui voit mes lieux ? (amis)</summary><p>Seulement les amis que tu as acceptés, et seulement les catégories que tu actives pour chacun. Tout démarre désactivé. On n'affiche jamais ton e-mail ni ton vrai nom : seulement ton pseudo. Tu peux retirer un ami, bloquer ou signaler quelqu'un quand tu veux.</p></details>
       <details class="faq"><summary>Comment changer la langue ?</summary><p></p><ol class="pasos-faq"><li>Ouvre ton Profil et touche ⚙️ Réglages.</li><li>Choisis espagnol, anglais ou français.</li></ol></details>
       <details class="faq"><summary>Comment supprimer mon compte ?</summary><p></p><ol class="pasos-faq"><li>Ouvre ton Profil et touche ⚙️ Réglages.</li><li>Choisis «Supprimer mon compte» et confirme.</li><li>Ton compte et tes photos sont supprimés. Si tu as besoin d'aide, écris à hola@favbest.es.</li></ol></details>
       <details class="faq"><summary>Dans quelles langues est-elle ?</summary><p>En espagnol, en anglais et en français.</p></details>
