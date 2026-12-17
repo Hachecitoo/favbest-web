@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://favbest.es/fr/">
+<link rel="alternate" hreflang="es" href="https://favbest.es/">
+<link rel="alternate" hreflang="en" href="https://favbest.es/en/">
+<link rel="alternate" hreflang="fr" href="https://favbest.es/fr/">
+<link rel="alternate" hreflang="x-default" href="https://favbest.es/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Favbest · Enregistre les lieux des réels</title>
+<meta name="description" content="Favbest enregistre les restaurants et bars que tu vois dans les réels Instagram et TikTok. Colle le lien et l'app remplit la fiche pour toi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--lima:#D7FF3A;--tinta:#16121F;--chicle:#FF5FA2;--mandarina:#FF8A3D;--crema:#FFF7EC;--gris:#5E5868;--linea:#E6DCCB;--blanco:#FFFFFF;
+--display:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif;--body:'DM Sans','Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--crema);color:var(--tinta);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--chicle);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.05;text-wrap:balance;letter-spacing:-.025em}
+h1{font-size:clamp(46px,7.4vw,92px);font-weight:800}
+h2{font-size:clamp(32px,4.8vw,54px);font-weight:800}
+h3{font-size:21px;font-weight:700;letter-spacing:-.01em}
+p{max-width:62ch}
+.etq{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:2px solid var(--tinta);border-radius:99px;padding:5px 14px;background:var(--blanco);margin-bottom:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--chicle);color:var(--tinta);font-weight:800;border:2px solid var(--tinta);border-radius:999px;padding:14px 26px;font-size:17px;text-decoration:none;box-shadow:4px 4px 0 var(--tinta);cursor:pointer;font-family:var(--body)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--tinta)}
+.btn.sec2{background:var(--blanco)}
+.btn-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px;align-items:center}
+.muted{color:var(--gris)}
+/* Cabecera */
+header{position:sticky;top:0;z-index:20;background:rgba(255,247,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:30px;text-decoration:none;letter-spacing:-.03em}
+nav{display:flex;gap:24px;font-size:15px;align-items:center}
+nav a{text-decoration:none;color:var(--gris);font-weight:500}
+nav a:hover{color:var(--tinta)}
+nav .btn{padding:9px 18px;font-size:15px;box-shadow:3px 3px 0 var(--tinta)}
+/* Secciones */
+section{padding:104px 0;border-bottom:1px solid var(--linea)}
+.hero{padding:96px 0 104px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero h1 mark{background:var(--lima);padding:0 .1em;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero p.lead{font-size:21px;color:var(--gris);margin-top:26px}
+.lema{margin-top:22px;font-family:var(--display);font-weight:700;font-size:20px}
+.lema span{color:var(--chicle)}
+.novedad-pill{display:inline-block;margin-top:16px;background:var(--lima);border:2px solid var(--tinta);border-radius:99px;padding:8px 16px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:3px 3px 0 var(--tinta)}
+.nota-beta{margin-top:18px;font-size:14px;color:var(--gris)}
+.blob{position:absolute;border-radius:50%;z-index:-1}
+.b1{width:420px;height:420px;background:var(--lima);right:-150px;bottom:-170px;opacity:.5}
+.b2{display:none}
+/* Móvil de ejemplo (hero) */
+.movil{width:100%;max-width:320px;margin:0 auto;background:var(--blanco);border:2px solid var(--tinta);border-radius:36px;padding:20px 18px 22px;box-shadow:10px 10px 0 var(--tinta);transform:rotate(2deg)}
+.movil .barra{display:flex;align-items:center;gap:8px;font-family:var(--display);font-weight:800;font-size:19px;margin-bottom:14px}
+.campo{border:2px solid var(--tinta);border-radius:14px;padding:11px 12px;font-size:13px;color:var(--gris);background:var(--crema);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.hallado{margin-top:12px;font-size:12px;font-weight:700}
+.ficha{margin-top:8px;border:2px solid var(--tinta);border-radius:16px;padding:12px;background:var(--lima)}
+.ficha b{font-family:var(--display);font-size:18px;display:block}
+.ficha small{font-size:12px;display:block;margin-top:2px}
+.pill{display:inline-block;font-size:11px;font-weight:700;border:1.5px solid var(--tinta);border-radius:99px;padding:2px 9px;margin-top:8px;background:var(--blanco)}
+.movil .btn-m{margin-top:12px;background:var(--tinta);color:var(--blanco);text-align:center;border-radius:14px;padding:11px;font-weight:700;font-size:15px}
+/* Cómo funciona */
+.pasos{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.pasos::before{content:"";position:absolute;left:12%;right:12%;top:30px;border-top:3px dashed var(--tinta);opacity:.35}
+.paso{position:relative;background:var(--blanco);border:2px solid var(--tinta);border-radius:24px;padding:28px;box-shadow:6px 6px 0 var(--tinta);display:flex;flex-direction:column;gap:12px}
+.paso .n{width:52px;height:52px;border-radius:50%;background:var(--lima);border:2px solid var(--tinta);color:var(--tinta);font-family:var(--display);font-weight:800;font-size:24px;display:grid;place-items:center}
+.paso p{font-size:16px;color:var(--gris)}
+.paso .ej{margin-top:6px;border:1.5px dashed var(--tinta);border-radius:12px;padding:10px 12px;font-size:14px;background:var(--crema)}
+.nota{margin-top:30px;font-size:15px;color:var(--gris)}
+/* Tu lista (tarjetas apiladas) */
+.lista-grid{display:grid;grid-template-columns:1fr 380px;gap:64px;align-items:center}
+.pila{position:relative;height:610px}
+.pc{position:absolute;left:0;right:0;height:180px;border:2px solid var(--tinta);border-radius:22px;background:var(--blanco);padding:22px;box-shadow:6px 6px 0 var(--tinta)}
+.pc1{top:0;transform:rotate(-3deg);background:#FFE3EF}
+.pc2{top:138px;transform:rotate(2deg)}
+.pc3{top:276px;transform:rotate(-1deg);background:var(--chicle)}
+.pc4{top:414px;transform:rotate(2deg);background:var(--tinta);color:var(--crema)}
+.pc.pc4 p{color:#C9C2D3}
+.pc4 .tg{color:var(--tinta)}
+.pc .tg{display:inline-block;border:2px solid var(--tinta);border-radius:99px;padding:2px 12px;font-size:13px;font-weight:700;background:#fff}
+.pc h3{margin-top:12px}
+.pc p{font-size:15px;color:var(--gris);margin-top:4px}
+.pc3 p{color:#fff}
+.lista-texto ul{list-style:none;margin-top:24px;display:grid;gap:12px}
+.lista-texto li{font-weight:500}
+/* Por dentro */
+.fase-app{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;margin-top:56px}
+.tel{background:var(--blanco);border:2px solid var(--tinta);border-radius:28px;padding:16px 14px 18px;box-shadow:6px 6px 0 var(--tinta);margin:0}
+.tel .cab{display:flex;justify-content:space-between;align-items:center;margin:4px 4px 12px}
+.tel .cab b{font-family:var(--display);font-size:22px;font-weight:800}
+.tel .pild{font-size:12px;font-weight:700;border:2px solid var(--tinta);border-radius:99px;padding:3px 10px;background:var(--lima)}
+.tel .chips2{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}
+.tel .chips2 span{font-size:12px;font-weight:700;border:2px solid var(--tinta);border-radius:99px;padding:3px 10px}
+.tel .chips2 .on{background:var(--chicle)}
+.fila2{display:flex;gap:12px;align-items:center;background:var(--crema);border:1.5px solid var(--tinta);border-radius:16px;padding:8px;margin-bottom:10px}
+.fila2 .th{width:56px;height:56px;border-radius:12px;flex:none;display:flex;align-items:center;justify-content:center;font-size:28px;border:1.5px solid var(--tinta)}
+.fila2 b{display:block;font-size:15px;line-height:1.2}
+.fila2 small{display:block;color:var(--gris);font-size:12px;margin-top:3px}
+.fila2 .est{font-size:12px;font-weight:700;margin-top:4px}
+.tel .gasto{background:var(--lima);border:1.5px solid var(--tinta);border-radius:14px;padding:10px 12px;font-size:14px;margin-top:4px}
+.tel .btn2{display:block;text-align:center;background:var(--lima);border:2px solid var(--tinta);border-radius:99px;padding:10px;font-weight:800;font-size:15px;margin-top:10px;box-shadow:3px 3px 0 var(--tinta)}
+.mapa2{position:relative;height:330px;border-radius:18px;border:1.5px solid var(--tinta);overflow:hidden;background:#EEF3DC}
+.mapa2 svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;width:34px;height:34px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--chicle);border:2px solid var(--tinta);box-shadow:2px 2px 0 var(--tinta)}
+.pin.l{background:var(--lima)}
+.pin::after{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--blanco);border:1.5px solid var(--tinta)}
+.tarjeta-mapa{position:absolute;left:10px;right:10px;bottom:10px;background:var(--blanco);border:1.5px solid var(--tinta);border-radius:14px;padding:10px 12px;font-size:14px}
+.tarjeta-mapa b{display:block}
+.tarjeta-mapa small{color:var(--gris)}
+.ficha2{height:150px;border-radius:14px;border:1.5px solid var(--tinta);display:flex;align-items:center;justify-content:center;font-size:56px;margin-bottom:12px}
+.pie-ficha{margin-top:6px;font-size:14px;color:var(--gris)}
+.caption2{margin:16px 4px 0;color:var(--gris);font-size:15px;line-height:1.45}
+/* Novedades */
+.destacado{margin-top:0;background:var(--lima);border:2px solid var(--tinta);border-radius:24px;padding:34px;box-shadow:6px 6px 0 var(--tinta);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.destacado .etq{margin-bottom:14px;background:var(--chicle)}
+.destacado h3{font-size:clamp(26px,3.6vw,38px);margin-bottom:12px}
+.destacado p{margin:0 0 10px;font-size:17px}
+.destacado .redes{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;font-weight:700}
+.destacado .redes span{background:var(--blanco);border:2px solid var(--tinta);border-radius:99px;padding:4px 12px;font-size:15px}
+.destacado .redes .flecha{background:none;border:0;padding:0;font-size:22px}
+.destacado .pasos{display:flex;flex-direction:column;gap:10px}
+.destacado .pasos div{background:var(--blanco);border:2px solid var(--tinta);border-radius:16px;padding:12px 16px;font-weight:700;box-shadow:3px 3px 0 var(--tinta)}
+@media(max-width:760px){.destacado{grid-template-columns:1fr;padding:24px}}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:52px}
+.tarjetas>div{background:var(--blanco);border:2px solid var(--tinta);border-radius:20px;padding:22px;box-shadow:4px 4px 0 var(--tinta)}
+.tarjetas h3{margin-bottom:8px}
+.tarjetas p{margin:0;color:var(--gris);font-size:15.5px}
+.tarjetas .mas{background:var(--lima)}
+/* Por qué (oscuro) */
+.mision{background:var(--tinta);color:var(--crema);border-bottom:0}
+.mision .etq{background:var(--lima);color:var(--tinta)}
+.mision blockquote{font-family:var(--display);font-weight:700;font-size:clamp(28px,4.4vw,46px);line-height:1.18;letter-spacing:-.02em;max-width:22em;text-wrap:balance}
+.mision blockquote em{font-style:normal;color:var(--lima)}
+.valores{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px;border-top:1px solid #3a3446;padding-top:36px}
+.valores p{color:#C9C2D3;font-size:15.5px;margin-top:6px}
+.valores h3{color:var(--crema)}
+/* FAQ */
+.faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+.faq{border-top:1px solid var(--linea);padding:18px 0}
+.faq:last-child{border-bottom:1px solid var(--linea)}
+.faq summary{cursor:pointer;font-family:var(--display);font-weight:700;font-size:20px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";font-size:26px;line-height:1;color:var(--chicle)}
+.faq[open] summary::after{content:"–"}
+.faq p{margin:12px 0 0;color:var(--gris)}
+.faq p:empty{display:none}
+.pasos-faq{margin:12px 0 0;padding-left:24px;color:var(--gris)}
+.pasos-faq li{margin:6px 0;padding-left:4px}
+.pasos-faq li::marker{color:var(--chicle);font-weight:800}
+/* Contacto */
+.cta-caja{background:var(--lima);border:2px solid var(--tinta);border-radius:32px;padding:60px 48px;box-shadow:10px 10px 0 var(--tinta);display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.cta-caja p{font-size:19px}
+.redes{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.redes .red{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:2px solid var(--tinta);border-radius:999px;background:var(--blanco);color:var(--tinta);font-weight:700;text-decoration:none;box-shadow:2px 2px 0 var(--tinta)}
+.redes .red:hover{background:var(--lima)}
+dialog{border:0;border-radius:20px;padding:24px;max-width:340px;width:calc(100% - 32px);background:var(--blanco);color:var(--tinta)}
+dialog::backdrop{background:rgba(22,18,31,.45)}
+dialog h3{margin-bottom:12px}
+dialog .op{display:block;width:100%;text-align:left;padding:14px 16px;margin:8px 0;border-radius:14px;border:1px solid var(--linea);background:var(--crema);font:600 16px var(--body);color:var(--tinta);text-decoration:none;cursor:pointer}
+dialog .cerrar{margin-top:8px;background:none;border:0;color:var(--gris);font:500 15px var(--body);cursor:pointer;width:100%}
+.langbar{background:var(--tinta);color:var(--crema);font-size:14px}
+.langbar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:6px;padding-top:7px;padding-bottom:7px}
+.langbar a{color:var(--crema);text-decoration:none;font-weight:700;padding:2px 10px;border-radius:99px;opacity:.75}
+.langbar a.on{background:var(--lima);color:var(--tinta);opacity:1}
+.langbar a:hover{opacity:1}
+footer{padding:36px 0;font-size:14px;color:var(--gris)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer a{color:var(--tinta)}
+footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
+.vp{position:fixed;bottom:12px;left:12px;background:var(--tinta);color:#fff;font-size:13px;padding:6px 12px;border-radius:99px;z-index:99}
+@media (max-width:900px){
+  section{padding:72px 0}
+  .hero{padding:56px 0 72px}
+  .hero-grid,.lista-grid,.faq-wrap{grid-template-columns:1fr;gap:44px}
+  .pasos,.valores{grid-template-columns:1fr}
+  .pasos::before{display:none}
+  nav a:not(.btn){display:none}
+  .movil{transform:none}
+  .cta-caja{padding:36px 24px}
+  .pila{height:590px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+</style>
+</head>
+<body>
+<div class="langbar"><div class="wrap"><span aria-hidden="true">🌍</span><a href="/" hreflang="es" lang="es" data-l="es">ES</a><a href="/en/" hreflang="en" lang="en" data-l="en">EN</a><a href="/fr/" hreflang="fr" lang="fr" class="on" data-l="fr">FR</a></div></div>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Favbest, accueil"><svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7.4-5.7-9.6-10C.7 8.6 2.6 4.4 6.4 4.1c2.2-.2 4 1 5.6 3 1.6-2 3.4-3.2 5.6-3 3.8.3 5.7 4.5 4 7.9C19.4 16.3 12 22 12 22z" fill="#FF5FA2" stroke="#16121F" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10.6" r="2.4" fill="#FFF7EC" stroke="#16121F" stroke-width="1.6"/></svg> favbest</a>
+    <nav aria-label="Principal">
+      <a href="#como">Comment ça marche</a>
+      <a href="#novedades">Nouveautés</a>
+      <a href="#faq">Questions</a>
+      <a class="btn" href="https://apps.apple.com/app/favbest/id6845097152" target="_blank" rel="noopener"> Télécharger</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="etq">Pour les amoureux de la bonne bouffe… et des soirées</span>
+      <h1>Tu l'as vu. <mark>Tu l'enregistres.</mark> Tu le vis.</h1>
+      <p class="lead">Colle le lien d'un réel Instagram ou TikTok, ou du profil du restaurant ou du bar, et Favbest l'enregistre pour toi avec son adresse, sa photo et une carte.</p>
+      <p class="lema">Colle le lien. <span>On s'occupe du reste.</span></p>
+      <div class="btn-row">
+        <a class="btn" href="https://apps.apple.com/app/favbest/id6845097152" target="_blank" rel="noopener"> Télécharger sur l'App Store</a>
+        <a class="btn sec2" href="#como">Voir comment ça marche</a>
+      </div>
+      <p class="nota-beta">Gratuit. Android arrive bientôt.</p>
+    </div>
+    <div class="movil" aria-label="Exemple de l'écran d'ajout d'un lieu">
+      <div class="barra"><svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7.4-5.7-9.6-10C.7 8.6 2.6 4.4 6.4 4.1c2.2-.2 4 1 5.6 3 1.6-2 3.4-3.2 5.6-3 3.8.3 5.7 4.5 4 7.9C19.4 16.3 12 22 12 22z" fill="#FF5FA2" stroke="#16121F" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10.6" r="2.4" fill="#FFF7EC" stroke="#16121F" stroke-width="1.6"/></svg> Ajouter un lieu</div>
+      <div class="campo">instagram.com/reel/…</div>
+      <div class="hallado">Regarde, on l'a trouvé !</div>
+      <div class="ficha">
+        <b>La Once Mil</b>
+        <small>Madrid · Rue d'exemple, 11</small>
+        <span class="pill">Tapas · Espagnol 🇪🇸</span>
+      </div>
+      <div class="btn-m">Enregistrer</div>
+    </div>
+  </div>
+</section>
+
+<section id="comparte-ya" style="padding:56px 0"><div class="wrap">
+<div class="destacado" id="compartir-directo">
+      <div>
+        <span class="etq">Nouveauté · disponible dans la version 1.0.1</span>
+        <h3>📲 Partage directement depuis Instagram et TikTok</h3>
+        <div class="redes"><span>📸 Instagram</span><span>🎵 TikTok</span><span class="flecha">→</span><span>💖 Favbest</span></div>
+        <p>Sans copier de lien. Tu vois un réel, tu touches «Partager» et tu choisis Favbest : le lieu s'enregistre tout seul.</p>
+        <p><strong>Aucun copier-coller.</strong> Disponible depuis la version 1.0.1 : mets l'app à jour sur l'App Store.</p>
+      </div>
+      <div class="pasos">
+        <div>1 · Tu vois le réel sur Instagram ou TikTok</div>
+        <div>2 · Tu touches Partager → Favbest</div>
+        <div>3 · C'est fait, enregistré 💖</div>
+      </div>
+    </div>
+</div></section>
+<section id="como">
+  <div class="wrap">
+    <span class="etq">Comment ça marche</span>
+    <h2>Du réel à ta liste en trois étapes</h2>
+    <div class="pasos">
+      <div class="paso"><span class="n">1</span><h3>Colle le lien</h3><p>Copie le lien d'un réel ou du profil du restaurant ou du bar, sur Instagram ou TikTok.</p><div class="ej">🔗 instagram.com/reel/…</div></div>
+      <div class="paso"><span class="n">2</span><h3>Confirme le lieu</h3><p>Favbest te propose le lieu avec son adresse et sa photo.</p><div class="ej">📍 La Once Mil · Madrid</div></div>
+      <div class="paso"><span class="n">3</span><h3>Vis-le</h3><p>Ouvre-le sur la carte, vas-y, note-le et si tu y retournerais, ajoute-le à ton 💘 Top.</p><div class="ej">💘 Top · 1 lieu</div></div>
+    </div>
+    <p class="nota">Tu connais un lieu que tu n'as pas vu dans un réel ? Cherche-le avec le <strong>+</strong> et enregistre-le aussi.</p>
+  </div>
+</section>
+
+<section id="lista">
+  <div class="wrap lista-grid">
+    <div class="lista-texto">
+      <span class="etq">Ta liste</span>
+      <h2>Tout ce que tu as vu, enregistré au même endroit</h2>
+      <p class="muted" style="margin-top:18px">Chaque lieu que tu enregistres devient une carte avec sa ville et son statut. En attente, Validés et ton 💘 Top, toujours sous la main.</p>
+      <ul>
+        <li>👀 En attente : ceux que tu veux essayer</li>
+        <li>✅ Validés : ceux que tu as déjà visités</li>
+        <li>💘 Top : ceux où tu retournerais</li>
+        <li>🍸 Soirée : tes bars et tes verres, dans leur propre liste</li>
+      </ul>
+    </div>
+    <div class="pila" aria-hidden="true">
+      <div class="pc pc1"><span class="tg">👀 En attente</span><h3>La Once Mil</h3><p>Madrid · enregistré il y a 2 jours</p></div>
+      <div class="pc pc2"><span class="tg">✅ Validés</span><h3>Tapas à La Latina</h3><p>Validé samedi · 9/10</p></div>
+      <div class="pc pc3"><span class="tg">💘 Top</span><h3>Brunch à Chueca</h3><p>J'y retournerais sans hésiter</p></div>
+      <div class="pc pc4"><span class="tg">🍸 Soirée</span><h3>Cocktail à Malasaña</h3><p>Bars et verres, à part de ta liste pour manger</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-por-dentro" id="app">
+  <div class="wrap">
+    <span class="etq">À l'intérieur</span>
+    <h2>Voilà à quoi ressemble l'app</h2>
+    <div class="fase-app">
+      <figure style="margin:0">
+        <div class="tel">
+          <div class="cab"><b>Enregistrés</b><span class="pild">Madrid ▾</span></div>
+          <div class="chips2"><span class="on">Tout 31</span><span>En attente 23</span><span>Validés 8</span><span>Top 3</span></div>
+          <div class="fila2"><div class="th" style="background:#FF5FA2">🍢</div><div><b>La Once Mil</b><small>Tapas · Madrid · €€</small><div class="est" style="color:var(--chicle)">👀 En attente</div></div></div>
+          <div class="fila2"><div class="th" style="background:#FF8A3D">🍝</div><div><b>Trattoria Nonna</b><small>Italien 🇮🇹 · Madrid · €€€</small><div class="est" style="color:var(--chicle)">👀 En attente</div></div></div>
+          <div class="fila2"><div class="th" style="background:#D7FF3A">🍣</div><div><b>Ramen Hoshi</b><small>Japonais 🇯🇵 · Madrid · €€</small><div class="est">★ 4,8 · ✅ Validé</div></div></div>
+        </div>
+        <p class="caption2">Ta liste, avec la cuisine, le prix et tes lieux en attente.</p>
+      </figure>
+      <figure style="margin:0">
+        <div class="tel">
+          <div class="cab"><b>Carte</b><span class="pild">Filtres</span></div>
+          <div class="mapa2">
+            <svg viewBox="0 0 300 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="300" height="330" fill="#EEF3DC"/>
+              <path d="M-10 120 Q80 90 140 130 T320 90" stroke="#fff" stroke-width="14" fill="none"/>
+              <path d="M60 -10 Q90 120 150 170 T230 340" stroke="#fff" stroke-width="10" fill="none"/>
+              <path d="M-10 250 L320 200" stroke="#F7E7B5" stroke-width="8" fill="none"/>
+              <path d="M180 -10 L120 340" stroke="#F7E7B5" stroke-width="6" fill="none"/>
+              <rect x="20" y="20" width="60" height="40" rx="6" fill="#D9E8C0"/>
+              <rect x="210" y="210" width="70" height="60" rx="6" fill="#D9E8C0"/>
+              <text x="150" y="160" font-size="11" fill="#6B6575" text-anchor="middle">Chamberí</text>
+              <text x="60" y="215" font-size="11" fill="#6B6575">Malasaña</text>
+            </svg>
+            <span class="pin" style="left:60px;top:70px"></span>
+            <span class="pin l" style="left:170px;top:120px"></span>
+            <span class="pin" style="left:220px;top:40px"></span>
+            <span class="pin" style="left:90px;top:190px"></span>
+            <div class="tarjeta-mapa"><b>Trattoria Nonna</b><small>À 12 min à pied · Itinéraire</small></div>
+          </div>
+        </div>
+        <p class="caption2">Tes lieux sur la carte, avec recherche, filtres et itinéraire en un geste.</p>
+      </figure>
+      <figure style="margin:0">
+        <div class="tel">
+          <div class="cab"><b>✅ Validé</b><span class="pild">Enregistrer</span></div>
+          <div class="ficha2" style="background:#FF8A3D">🍢</div>
+          <b style="font-family:var(--display);font-size:20px">La Once Mil</b>
+          <div class="pie-ficha">Tapas · Madrid · €€</div>
+          <div class="fila2" style="margin-top:10px;background:var(--blanco)"><div><b>★★★★☆ 4/5</b><small>Les tripes, énormes. À refaire entre amis.</small></div></div>
+          <div class="gasto">💶 Tu as dépensé 24 € par personne</div>
+          <span class="btn2">Enregistrer</span>
+        </div>
+        <p class="caption2">Note ce que tu as goûté et indique ce que tu as dépensé. Ton profil devient ton guide.</p>
+      </figure>
+      <figure style="margin:0">
+        <div class="tel">
+          <div class="cab"><b>Accueil</b><span class="pild">Madrid ▾</span></div>
+          <div class="chips2"><span class="on">🔥 Prochain plan · 5</span></div>
+          <div class="fila2"><div class="th" style="background:#FF5FA2">🥩</div><div><b>Tinkuy</b><small>Péruvien · Madrid · €€</small><div class="est">🔥 Plus que 2 jours</div></div></div>
+          <div class="fila2"><div class="th" style="background:#D7FF3A">🍔</div><div><b>Smash Club</b><small>Burgers · Madrid · €</small><div class="est">💘 Top · ★ 4,6</div></div></div>
+          <div class="fila2" style="background:var(--tinta);color:var(--crema)"><div class="th" style="background:#FF5FA2">🍸</div><div style="flex:1"><b>Soirée · bars et verres</b><small style="color:#C9C2D3">Ta liste de bars, à part</small></div></div>
+          <span class="btn2">On y va ! →</span>
+        </div>
+        <p class="caption2">Accueil : ton prochain plan avec son compte à rebours, ton Top et ta liste Soirée.</p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="novedades">
+  <div class="wrap">
+    <span class="etq">Nouveautés</span>
+    <h2>Ce que tu peux déjà faire</h2>
+    <div class="tarjetas">
+      <div><h3>💬 Partage-les par WhatsApp ou e-mail</h3><p>Tu veux montrer tes lieux enregistrés à quelqu'un ? Envoie-les depuis l'app par WhatsApp ou par e-mail, en quelques touches.</p></div>
+      <div><h3>✈️ Enregistre pour ton prochain voyage</h3><p>Enregistre des réels ou des restaurants d'autres villes et pays. Une fois là-bas, Favbest te les a préparés pour choisir où aller.</p></div>
+      <div><h3>🔗 Depuis un réel ou un profil</h3><p>Colle le lien d'un réel ou du profil du restaurant. On lit sa bio et son site pour le retrouver.</p></div>
+      <div><h3>🍸 Bars et soirées</h3><p>Enregistre aussi des bars et des cocktails bars. Marque-les comme Soirée et tu auras leur propre liste, à part de tes En attente et Validés.</p></div>
+      <div><h3>🔥 Prochain plan, avec une date</h3><p>Choisis le jour et l'heure et tu verras le compte à rebours. Une fois ce jour passé, il retourne tout seul dans sa liste.</p></div>
+      <div><h3>📍 Alertes quand tu passes à côté</h3><p>Si tu passes à côté de l'un de tes lieux, on te prévient et on te dit dans quelle liste il se trouve.</p></div>
+      <div><h3>🗺️ Carte avec recherche</h3><p>Cherche tes lieux par nom, rue ou compte, et filtre par liste et prix.</p></div>
+      <div><h3>🧭 Itinéraire</h3><p>Ouvre-le dans Apple Plans ou Google Maps.</p></div>
+      <div><h3>🔒 Protégée par Face ID</h3><p>Active Face ID, Touch ID ou l'empreinte et ta liste se verrouille quand tu quittes l'app. Toi seul(e) la vois.</p></div>
+      <div><h3>⚡ Connecte-toi en un geste</h3><p>Crée ton compte avec Apple, Google ou ton e-mail. Aucun mot de passe à retenir.</p></div>
+      <div><h3>🌍 Dans ta langue</h3><p>Favbest parle espagnol, anglais et français. Change-la quand tu veux.</p></div>
+      <div class="mas"><h3>… et bien plus</h3><p>Découvre-le toi-même : l'app grandit chaque semaine.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="mision" id="mision">
+  <div class="wrap">
+    <span class="etq">Pourquoi Favbest</span>
+    <blockquote>Qu'aucune bonne adresse ne reste oubliée dans une vidéo. <em>Tes enregistrements sont à toi.</em></blockquote>
+    <div class="valores">
+      <div><h3>Simplicité</h3><p>Tu colles un lien et c'est tout. Pas de longs formulaires.</p></div>
+      <div><h3>Confiance</h3><p>On ne garde que le nécessaire pour que l'app fonctionne. On ne vend pas tes données.</p></div>
+      <div><h3>Proximité</h3><p>On est une petite équipe. Écris-nous à hola@favbest.es.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq-wrap">
+    <div>
+      <span class="etq">Questions</span>
+      <h2>Questions fréquentes</h2>
+    </div>
+    <div>
+      <details class="faq"><summary>Qu'est-ce que Favbest ?</summary><p>Une app pour enregistrer les restaurants et bars que tu vois dans les réels Instagram ou TikTok. Tu colles le lien et l'app remplit la fiche pour toi.</p></details>
+      <details class="faq"><summary>C'est gratuit ?</summary><p>Oui, pour l'instant Favbest est gratuit.</p></details>
+      <details class="faq"><summary>Sur quel téléphone ça marche ?</summary><p>Elle est disponible pour iPhone sur l'App Store. Android arrive bientôt.</p></details>
+      <details class="faq"><summary>Ça marche seulement avec les réels ?</summary><p>Non, tu peux aussi chercher n'importe quel bar ou restaurant par son nom avec le bouton +.</p></details>
+      <details class="faq"><summary>Quels liens accepte-t-elle ?</summary><p>Les réels Instagram et les vidéos TikTok, ainsi que les profils Instagram et TikTok.</p></details>
+      <details class="faq"><summary>Dois-je créer un compte ?</summary><p>Oui, avec ton e-mail. Comme ça tes lieux enregistrés sont toujours avec toi.</p></details>
+      <details class="faq"><summary>Quelles données gardez-vous et comment les protégez-vous ?</summary><p>Seulement le nécessaire pour que l'app fonctionne : ton compte et les lieux que tu enregistres. On ne vend pas tes données. Tu peux lire la politique complète sur la page de confidentialité.</p></details>
+      <details class="faq"><summary>Comment enregistrer un restaurant depuis un réel ?</summary><p></p><ol class="pasos-faq"><li>Ouvre le réel sur Instagram ou TikTok, touche Partager et copie le lien.</li><li>Ouvre Favbest et touche le bouton +.</li><li>Colle le lien.</li><li>Vérifie le lieu qu'on a trouvé (nom, adresse et photo) et choisis la catégorie.</li><li>Touche Enregistrer. Tu le retrouveras dans En attente 👀.</li></ol></details>
+      <details class="faq"><summary>Comment enregistrer un lieu en le cherchant par son nom ?</summary><p></p><ol class="pasos-faq"><li>Touche le bouton + dans l'app.</li><li>Écris le nom du bar ou du restaurant et choisis le bon parmi les suggestions.</li><li>S'il n'apparaît pas, utilise l'option pour l'ajouter à la main.</li><li>Touche Enregistrer.</li></ol></details>
+      <details class="faq"><summary>Comment organiser mes lieux ?</summary><p></p><ol class="pasos-faq"><li>Va dans Enregistrés.</li><li>Les lieux à essayer sont dans En attente 👀 ; quand tu y vas, passe-les dans Validés ✅.</li><li>Marque tes favoris comme Top 💘.</li><li>Pour un plan précis, choisis 🔥 Prochain plan, avec date et heure, et tu verras le compte à rebours.</li></ol></details>
+      <details class="faq"><summary>Comment partager mes restaurants avec quelqu'un ?</summary><p></p><ol class="pasos-faq"><li>Va dans Enregistrés.</li><li>Touche «Partager plusieurs» et choisis les lieux.</li><li>Envoie-les par WhatsApp ou par e-mail.</li></ol></details>
+      <details class="faq"><summary>Comment enregistrer des lieux pour un voyage ?</summary><p></p><ol class="pasos-faq"><li>Enregistre les réels ou restaurants de cette ville ou de ce pays comme n'importe quel autre.</li><li>Une fois sur place, change de ville pour ne voir que les lieux de là-bas.</li><li>Ouvre la carte ou touche «Itinéraire» pour y aller avec Apple Plans ou Google Maps.</li></ol></details>
+      <details class="faq"><summary>Comment activer Face ID pour protéger ma liste ?</summary><p></p><ol class="pasos-faq"><li>Ouvre ton Profil et touche ⚙️ Réglages.</li><li>Dans Sécurité, active Face ID, Touch ID ou l'empreinte.</li><li>À partir de là, ta liste se verrouille quand tu quittes l'app.</li></ol></details>
+      <details class="faq"><summary>Comment changer la langue ?</summary><p></p><ol class="pasos-faq"><li>Ouvre ton Profil et touche ⚙️ Réglages.</li><li>Choisis espagnol, anglais ou français.</li></ol></details>
+      <details class="faq"><summary>Comment supprimer mon compte ?</summary><p></p><ol class="pasos-faq"><li>Ouvre ton Profil et touche ⚙️ Réglages.</li><li>Choisis «Supprimer mon compte» et confirme.</li><li>Ton compte et tes photos sont supprimés. Si tu as besoin d'aide, écris à hola@favbest.es.</li></ol></details>
+      <details class="faq"><summary>Dans quelles langues est-elle ?</summary><p>En espagnol, en anglais et en français.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <div class="cta-caja">
+      <span class="etq" style="margin-bottom:0">Contact</span>
+      <h2>Des questions ou des idées ?</h2>
+      <p>Écris-nous et on te répond nous-mêmes.</p>
+      <button class="btn" id="abrir-contacto" type="button">Écrire à hola@favbest.es</button>
+      <div class="redes">Suis-nous : <a class="red" href="https://www.instagram.com/favbest.es/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg> Instagram · @favbest.es</a> <a class="red" href="https://www.tiktok.com/@favbest.es" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg> TikTok · @favbest.es</a></div>
+    </div>
+    <dialog id="dlg-contacto" aria-labelledby="dlg-titulo">
+      <h3 id="dlg-titulo">Comment veux-tu nous écrire ?</h3>
+      <a class="op" href="mailto:hola@favbest.es">Mail de l'iPhone</a>
+      <a class="op" href="https://mail.google.com/mail/?view=cm&amp;to=hola@favbest.es" target="_blank" rel="noopener">Gmail</a>
+      <a class="op" href="https://outlook.live.com/mail/0/deeplink/compose?to=hola@favbest.es" target="_blank" rel="noopener">Outlook</a>
+      <button class="op" id="copiar" type="button">Copier l'adresse</button>
+      <button class="cerrar" id="cerrar-contacto" type="button">Fermer</button>
+    </dialog>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Favbest · <a href="/privacidad/">Confidentialité</a></span>
+    <span><a href="https://www.instagram.com/favbest.es/" target="_blank" rel="noopener" aria-label="Instagram" class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a> <a href="https://www.tiktok.com/@favbest.es" target="_blank" rel="noopener" aria-label="TikTok" class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></span>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.langbar a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('fb-lang',a.dataset.l)}catch(e){}}));
+(function(){if(location.pathname!=='/')return;var g;try{g=localStorage.getItem('fb-lang')}catch(e){}if(g)return;var l=(navigator.language||'es').slice(0,2);if(l==='en'||l==='fr')location.replace('/'+l+'/');})();
+const dlg=document.getElementById('dlg-contacto');
+document.getElementById('abrir-contacto').addEventListener('click',()=>dlg.showModal());
+document.getElementById('cerrar-contacto').addEventListener('click',()=>dlg.close());
+document.getElementById('copiar').addEventListener('click',async e=>{
+  try{await navigator.clipboard.writeText('hola@favbest.es');e.target.textContent='Copié !';}
+  catch(err){e.target.textContent='hola@favbest.es';}
+});
+</script>
+
+<script data-goatcounter="https://favbest.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
