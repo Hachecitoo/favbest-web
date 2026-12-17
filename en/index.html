@@ -124,8 +124,8 @@ section{padding:104px 0;border-bottom:1px solid var(--linea)}
 .destacado .redes{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;font-weight:700}
 .destacado .redes span{background:var(--blanco);border:2px solid var(--tinta);border-radius:99px;padding:4px 12px;font-size:15px}
 .destacado .redes .flecha{background:none;border:0;padding:0;font-size:22px}
-.destacado .pasos{display:flex;flex-direction:column;gap:10px}
-.destacado .pasos div{background:var(--blanco);border:2px solid var(--tinta);border-radius:16px;padding:12px 16px;font-weight:700;box-shadow:3px 3px 0 var(--tinta)}
+.destacado .pasos3{display:flex;flex-direction:column;gap:10px}
+.destacado .pasos3 div{background:var(--blanco);border:2px solid var(--tinta);border-radius:16px;padding:12px 16px;font-weight:700;box-shadow:3px 3px 0 var(--tinta)}
 @media(max-width:760px){.destacado{grid-template-columns:1fr;padding:24px}}
 .tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:52px}
 .tarjetas>div{background:var(--blanco);border:2px solid var(--tinta);border-radius:20px;padding:22px;box-shadow:4px 4px 0 var(--tinta)}
@@ -163,16 +163,16 @@ dialog::backdrop{background:rgba(22,18,31,.45)}
 dialog h3{margin-bottom:12px}
 dialog .op{display:block;width:100%;text-align:left;padding:14px 16px;margin:8px 0;border-radius:14px;border:1px solid var(--linea);background:var(--crema);font:600 16px var(--body);color:var(--tinta);text-decoration:none;cursor:pointer}
 dialog .cerrar{margin-top:8px;background:none;border:0;color:var(--gris);font:500 15px var(--body);cursor:pointer;width:100%}
-.amigos-caja{background:var(--blanco);border:2px solid var(--tinta);border-radius:24px;padding:34px;box-shadow:6px 6px 0 var(--tinta);display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
-.amigos-caja .etq{background:var(--chicle);margin-bottom:14px}
-.amigos-caja .lead2{font-size:18px;margin:14px 0}
-.pasos-amigos{margin:14px 0;padding-left:24px}
-.pasos-amigos li{margin:10px 0;padding-left:4px}
-.pasos-amigos li::marker{color:var(--chicle);font-weight:800}
-.priv-amigos{font-size:15px;color:var(--gris);background:var(--crema);border:2px solid var(--linea);border-radius:14px;padding:12px 14px}
-.amigos-tel{display:flex;flex-direction:column;gap:18px;align-items:center}
-.amigos-tel .tel{width:100%;max-width:320px}
-@media(max-width:900px){.amigos-caja{grid-template-columns:1fr;padding:24px}}
+#novedad-destacada{padding:64px 0}
+.destacados{display:flex;flex-direction:column;gap:36px}
+.destacado{margin-top:0;align-items:center}
+.destacado.blanco{background:var(--blanco);grid-template-columns:1.2fr .8fr}
+.destacado.blanco .tel{width:100%;max-width:320px;justify-self:center}
+.destacado ol.pasos-amigos{margin:14px 0;padding-left:24px}
+.destacado .pasos-amigos li{margin:9px 0;padding-left:4px}
+.destacado .pasos-amigos li::marker{color:var(--chicle);font-weight:800}
+.destacado .priv-amigos{font-size:15px;color:var(--gris);background:var(--crema);border:2px solid var(--linea);border-radius:14px;padding:12px 14px;margin-top:16px}
+@media(max-width:900px){#novedad-destacada{padding:48px 0}.destacados{gap:28px}.destacado.blanco{grid-template-columns:1fr}}
 .langbar{background:var(--tinta);color:var(--crema);font-size:14px}
 .langbar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:6px;padding-top:7px;padding-bottom:7px}
 .langbar a{color:var(--crema);text-decoration:none;font-weight:700;padding:2px 10px;border-radius:99px;opacity:.75}
@@ -242,54 +242,45 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
   </div>
 </section>
 
-<section id="comparte-ya" style="padding:56px 0"><div class="wrap">
+<section id="novedad-destacada"><div class="wrap destacados">
 <div class="destacado" id="compartir-directo">
-      <div>
+  <div>
         <span class="etq">New · available now in version 1.0.1</span>
         <h3>📲 Share straight from Instagram and TikTok</h3>
         <div class="redes"><span>📸 Instagram</span><span>🎵 TikTok</span><span class="flecha">→</span><span>💖 Favbest</span></div>
         <p>No copying links. You see a reel, tap «Share» and pick Favbest: the place saves itself.</p>
         <p><strong>No copy and paste at all.</strong> Available since version 1.0.1: update the app on the App Store.</p>
       </div>
-      <div class="pasos">
+      <div class="pasos3">
         <div>1 · You see the reel on Instagram or TikTok</div>
         <div>2 · You tap Share → Favbest</div>
         <div>3 · Done, saved 💖</div>
       </div>
     </div>
-</div></section>
-<section id="amigos" style="padding:56px 0"><div class="wrap">
-<div class="amigos-caja">
-  <div class="amigos-txt">
-    <span class="etq">New · available now</span>
-    <h2>👥 Friends: share your places</h2>
-    <p class="lead2">Look up a friend by their nickname, send them a request and, once they accept, you can see the places you choose to share. You decide what each person sees.</p>
-    <ol class="pasos-amigos">
-      <li><b>Find them by nickname.</b> Type their nickname and the app tells you right away whether it exists.</li>
-      <li><b>Send the request.</b> Your friend accepts or declines it from their Friends screen.</li>
-      <li><b>Choose what you share.</b> With switches: Pending, Checked and Night out. Everything starts off and you turn it on, friend by friend.</li>
-      <li><b>Save it with one tap.</b> If a friend shares a place you like, add it to your list with «Save to my list».</li>
-    </ol>
-    <p class="priv-amigos">🔒 Your email and real name are never shown, only your nickname. You can unfriend, block or report whenever you like.</p>
-  </div>
-  <div class="amigos-tel">
-    <div class="tel">
-      <div class="cab"><b>Friends 👥</b><span class="pild">Close</span></div>
-      <div class="campo">@lucia.madrid</div>
-      <div class="hallado">✅ @lucia.madrid exists. You can send them the request now.</div>
-      <span class="btn2">Send request</span>
-      <div class="fila2"><div><b>Your friends (2)</b><small>Shares with you: Pending · Night out</small></div></div>
+<div class="destacado blanco" id="amigos">
+      <div>
+        <span class="etq">New · available now</span>
+        <h3>👥 Friends: share your places</h3>
+        <p>Look up a friend by their nickname, send them a request and, once they accept, you can see the places you choose to share. You decide what each person sees.</p>
+        <ol class="pasos-amigos">
+          <li><b>Find them by nickname.</b> Type their nickname and the app tells you right away whether it exists.</li>
+          <li><b>Send the request.</b> Your friend accepts or declines it from their Friends screen.</li>
+          <li><b>Choose what you share.</b> With switches: Pending, Checked and Night out. Everything starts off and you turn it on, friend by friend.</li>
+          <li><b>Save it with one tap.</b> If a friend shares a place you like, add it to your list with «Save to my list».</li>
+        </ol>
+        <p class="priv-amigos">🔒 Your email and real name are never shown, only your nickname. You can unfriend, block or report whenever you like.</p>
+      </div>
+      <div class="tel">
+        <div class="cab"><b>Friends 👥</b><span class="pild">Close</span></div>
+        <div class="campo">@lucia.madrid</div>
+        <div class="hallado">✅ @lucia.madrid exists. You can send them the request now.</div>
+        <span class="btn2">Send request</span>
+        <div class="hallado" style="margin-top:14px">What @lucia.madrid sees of you</div>
+        <div class="chips2"><span class="on">Pending ✔</span><span>Checked ✖</span><span class="on">Night out ✔</span></div>
+        <div class="fila2" style="background:var(--lima)"><div><b>Bar Neón</b><small>Madrid · Pending</small></div></div>
+        <span class="btn2">Save to my list</span>
+      </div>
     </div>
-    <div class="tel">
-      <div class="cab"><b>What @lucia.madrid sees of you</b></div>
-      <div class="fila2"><div><b>Pending</b></div><div class="est">Yes</div></div>
-      <div class="fila2"><div><b>Checked</b></div><div class="est">No</div></div>
-      <div class="fila2"><div><b>Night out</b></div><div class="est">Yes</div></div>
-      <div class="fila2" style="background:var(--lima)"><div><b>Bar Neón</b><small>Madrid · Pending</small></div></div>
-      <span class="btn2">Save to my list</span>
-    </div>
-  </div>
-</div>
 </div></section>
 <section id="como">
   <div class="wrap">
@@ -404,8 +395,7 @@ footer .ico{display:inline-flex;vertical-align:middle;color:inherit}
       <div><h3>🍸 Bars and night out</h3><p>Save bars and cocktail bars too. Mark them as Night out and you'll get their own list, apart from your Pending and Checked.</p></div>
       <div><h3>🔥 Next plan, with a date</h3><p>Pick the day and time and you'll see the countdown. After that day, it goes back to its list on its own.</p></div>
       <div><h3>📍 Alerts when you pass nearby</h3><p>If you walk past one of your places, we let you know and tell you which list it's in.</p></div>
-      <div><h3>🗺️ Map with search</h3><p>Search your places by name, street or account, and filter by list and price.</p></div>
-      <div><h3>🧭 Directions</h3><p>Open it in Apple Maps or Google Maps.</p></div>
+      <div><h3>🗺️ Map and directions</h3><p>Search your places by name, street or account, filter by list and price, and open them in Apple Maps or Google Maps.</p></div>
       <div><h3>🔒 Protected with Face ID</h3><p>Turn on Face ID, Touch ID or fingerprint and your list locks when you leave the app. Only you can see it.</p></div>
       <div><h3>⚡ Get in with one tap</h3><p>Create your account with Apple, Google or your email. No passwords to remember.</p></div>
       <div><h3>🌍 In your language</h3><p>Favbest speaks Spanish, English and French. Change it whenever you like.</p></div>

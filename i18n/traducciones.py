@@ -220,3 +220,10 @@ T += [
 ("¿Quién ve mis sitios? (amigos)","Who sees my places? (friends)","Qui voit mes lieux ? (amis)"),
 ("Solo los amigos que hayas aceptado, y solo las categorías que actives para cada uno. Todo empieza apagado. Nunca mostramos tu email ni tu nombre real: solo tu nick. Puedes dejar de ser amigos, bloquear o denunciar a alguien cuando quieras.","Only friends you've accepted, and only the categories you turn on for each one. Everything starts off. We never show your email or real name: only your nickname. You can unfriend, block or report someone whenever you like.","Seulement les amis que tu as acceptés, et seulement les catégories que tu actives pour chacun. Tout démarre désactivé. On n'affiche jamais ton e-mail ni ton vrai nom : seulement ton pseudo. Tu peux retirer un ami, bloquer ou signaler quelqu'un quand tu veux."),
 ]
+T += [
+("Lo que ve @lucia.madrid de ti</div>","What @lucia.madrid sees of you</div>","Ce que @lucia.madrid voit de toi</div>"),
+("<span class=\"on\">Pendientes ✔</span><span>Fichados ✖</span><span class=\"on\">Noche ✔</span>","<span class=\"on\">Pending ✔</span><span>Checked ✖</span><span class=\"on\">Night out ✔</span>","<span class=\"on\">En attente ✔</span><span>Validés ✖</span><span class=\"on\">Soirée ✔</span>"),
+]
+T += [
+("<h3>🗺️ Mapa y cómo llegar</h3><p>Busca tus sitios por nombre, calle o cuenta, filtra por lista y precio, y ábrelos en Apple Maps o Google Maps.</p>","<h3>🗺️ Map and directions</h3><p>Search your places by name, street or account, filter by list and price, and open them in Apple Maps or Google Maps.</p>","<h3>🗺️ Carte et itinéraire</h3><p>Cherche tes lieux par nom, rue ou compte, filtre par liste et prix, et ouvre-les dans Apple Plans ou Google Maps.</p>"),
+]
