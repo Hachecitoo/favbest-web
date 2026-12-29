@@ -14,6 +14,8 @@ for idx, lang in ((1, 'en'), (2, 'fr')):
     s = s.replace(' class="on" data-l="es">ES', ' data-l="es">ES', 1)
     s = s.replace(' data-l="%s">' % lang, ' class="on" data-l="%s">' % lang, 1)
     s = s.replace('<link rel="alternate" hreflang="es"', '<link rel="canonical" href="https://favbest.es/%s/">\n<link rel="alternate" hreflang="es"' % lang, 1)
+    for p in ('privacidad', 'condiciones'):  # páginas legales traducidas a mano en /en/ y /fr/
+        s = s.replace('href="/%s/"' % p, 'href="/%s/%s/"' % (lang, p))
     os.makedirs(lang, exist_ok=True)
     open(os.path.join(lang, 'index.html'), 'w', encoding='utf-8').write(s)
     print(lang, 'ok')
